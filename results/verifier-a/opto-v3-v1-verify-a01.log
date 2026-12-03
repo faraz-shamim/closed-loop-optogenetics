@@ -1,0 +1,32 @@
+[{"stream_name":"stderr","time":9.203073954,"data":"/kaggle/src/script.py:78: FutureWarning: DataFrameGroupBy.apply operated on the grouping columns. This behavior is deprecated, and in a future version of pandas the grouping columns will be excluded from the operation. Either pass `include_groups=False` to exclude the groupings or explicitly select the grouping columns after groupby to silence this warning.\n"}
+,{"stream_name":"stderr","time":9.203160492,"data":"  ate = H.groupby(\"cohort\").apply(lambda g: (g.P_y0 - g.P_y1).mean())\n"}
+,{"stream_name":"stdout","time":9.22688758,"data":"                               check   independent ledger_key        ledger  pass\n"}
+,{"stream_name":"stdout","time":9.226914805,"data":"0                            P1.mean -5.478252e-02    P1.mean -5.478252e-02  True\n"}
+,{"stream_name":"stdout","time":9.226920414,"data":"1                              P1.se  1.481506e-02      P1.se  1.481506e-02  True\n"}
+,{"stream_name":"stdout","time":9.226924531,"data":"2                              P1.lo -9.716744e-02      P1.lo -9.716744e-02  True\n"}
+,{"stream_name":"stdout","time":9.226928843,"data":"3                              P1.hi -1.239760e-02      P1.hi -1.239760e-02  True\n"}
+,{"stream_name":"stdout","time":9.226933111,"data":"4                             P1.p_t  1.527529e-03     P1.p_t  1.527529e-03  True\n"}
+,{"stream_name":"stdout","time":9.226937388,"data":"5                               P1.n  2.000000e+01       P1.n  2.000000e+01  True\n"}
+,{"stream_name":"stdout","time":9.226941274,"data":"6                            P2.mean -1.269105e-01    P2.mean -1.269105e-01  True\n"}
+,{"stream_name":"stdout","time":9.226945258,"data":"7                              P2.se  1.338418e-02      P2.se  1.338418e-02  True\n"}
+,{"stream_name":"stdout","time":9.226949468,"data":"8                              P2.lo -1.652018e-01      P2.lo -1.652018e-01  True\n"}
+,{"stream_name":"stdout","time":9.226953412,"data":"9                              P2.hi -8.861928e-02      P2.hi -8.861928e-02  True\n"}
+,{"stream_name":"stdout","time":9.226957394,"data":"10                            P2.p_t  1.230808e-08     P2.p_t  1.230808e-08  True\n"}
+,{"stream_name":"stdout","time":9.226961334,"data":"11                              P2.n  2.000000e+01       P2.n  2.000000e+01  True\n"}
+,{"stream_name":"stdout","time":9.22696527,"data":"12                           P3.mean -1.230924e-01    P3.mean -1.230924e-01  True\n"}
+,{"stream_name":"stdout","time":9.22696978,"data":"13                             P3.se  9.526350e-03      P3.se  9.526350e-03  True\n"}
+,{"stream_name":"stdout","time":9.226974027,"data":"14                             P3.lo -1.503466e-01      P3.lo -1.503466e-01  True\n"}
+,{"stream_name":"stdout","time":9.226978661,"data":"15                             P3.hi -9.583809e-02      P3.hi -9.583809e-02  True\n"}
+,{"stream_name":"stdout","time":9.226982699,"data":"16                            P3.p_t  7.355829e-11     P3.p_t  7.355829e-11  True\n"}
+,{"stream_name":"stdout","time":9.226986746,"data":"17                              P3.n  2.000000e+01       P3.n  2.000000e+01  True\n"}
+,{"stream_name":"stdout","time":9.226990856,"data":"18  ate_positive_units_model_seconds  5.345778e-01        NaN           NaN  True\n"}
+,{"stream_name":"stdout","time":9.226994843,"data":"19           durations_within_[0,10]  1.000000e+01        NaN           NaN  True\n"}
+,{"stream_name":"stdout","time":9.226999031,"data":"20               one_row_per_history  0.000000e+00        NaN           NaN  True\n"}
+,{"stream_name":"stdout","time":9.227004705,"data":"ALL PASS\n"}
+,{"stream_name":"stderr","time":12.215581518,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":12.21565151,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":12.616483629,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":12.616512715,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":14.621095822000001,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":15.918184519,"data":"[NbConvertApp] Writing 496563 bytes to __results__.html\n"}
+]

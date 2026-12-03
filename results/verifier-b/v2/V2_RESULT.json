@@ -1,0 +1,14 @@
+{
+ "kernel": "opto-v3-v2-verify-agg-a01",
+ "main_sha256": "69e0a773720aa884ca54d994019987031c4d6ac0796191b184d827cbf0767a75",
+ "checks": 80,
+ "failures": 0,
+ "inputs": [
+  "/kaggle/input/notebooks/farazsha/opto-v3-c1-wc-a-a01/c1/rank.csv.gz",
+  "/kaggle/input/notebooks/farazsha/opto-v3-c1-wc-b-a01/c1/rank.csv.gz",
+  "/kaggle/input/notebooks/farazsha/opto-v3-c1-wc-c-a01/c1/rank.csv.gz",
+  "/kaggle/input/notebooks/farazsha/opto-v3-c1-wc-d-a01/c1/rank.csv.gz",
+  "/kaggle/input/notebooks/farazsha/opto-v3-c1-wc-e-a01/c1/rank.csv.gz",
+  "/kaggle/input/notebooks/farazsha/opto-v3-c3-epi-ctla-a01/c3/rank.csv.gz"
+ ]
+}

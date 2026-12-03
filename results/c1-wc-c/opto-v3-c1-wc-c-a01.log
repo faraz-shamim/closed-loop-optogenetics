@@ -1,0 +1,13 @@
+[{"stream_name":"stdout","time":581.395127437,"data":"generated cohort 8 {'cohort': 8, 'train_hist': 4096, 'train_elig': 1824, 'cal_elig': 460, 'test_hist': 1024, 'test_elig': 462, 'fail_train': 0.0, 'fail_test': 0.0, 'prefix_fail': 0} t=574s\n"}
+,{"stream_name":"stdout","time":1091.492124447,"data":"generated cohort 9 {'cohort': 9, 'train_hist': 4096, 'train_elig': 1854, 'cal_elig': 468, 'test_hist': 1024, 'test_elig': 440, 'fail_train': 0.0, 'fail_test': 0.0, 'prefix_fail': 0} t=1084s\n"}
+,{"stream_name":"stdout","time":1643.148174456,"data":"generated cohort 10 {'cohort': 10, 'train_hist': 4096, 'train_elig': 1830, 'cal_elig': 518, 'test_hist': 1024, 'test_elig': 440, 'fail_train': 0.0, 'fail_test': 0.0, 'prefix_fail': 0} t=1636s\n"}
+,{"stream_name":"stdout","time":2181.186239368,"data":"generated cohort 11 {'cohort': 11, 'train_hist': 4096, 'train_elig': 1879, 'cal_elig': 491, 'test_hist': 1024, 'test_elig': 469, 'fail_train': 0.0, 'fail_test': 0.0, 'prefix_fail': 0} t=2174s\n"}
+,{"stream_name":"stdout","time":2454.052053653,"data":"batch done [8, 9, 10, 11] t=2447s\n"}
+,{"stream_name":"stdout","time":2454.056039076,"data":"C1 COMPLETE c t=2447s\n"}
+,{"stream_name":"stderr","time":2458.246762626,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":2458.246803426,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":2458.648221072,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":2458.648252712,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":2459.622055954,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":2461.063771744,"data":"[NbConvertApp] Writing 517326 bytes to __results__.html\n"}
+]

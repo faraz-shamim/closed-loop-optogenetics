@@ -1,0 +1,5 @@
+cohort,train_hist,train_elig,cal_elig,test_hist,test_elig,fail_train,fail_test,prefix_fail
+4,4096,1927,438,1024,472,0.0,0.0,0
+5,4096,1784,439,1024,456,0.0,0.0,0
+6,4096,1829,421,1024,432,0.0,0.0,0
+7,4096,1698,485,1024,464,0.0,0.0,0

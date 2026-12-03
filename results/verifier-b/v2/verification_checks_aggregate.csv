@@ -1,0 +1,81 @@
+check,independent,ledger_key,ledger,tol,pass
+P1.mean,-0.05478252061480453,P1.mean,-0.05478252061480453,1e-07,True
+P1.se,0.014815062013912812,P1.se,0.014815062013912812,1e-07,True
+P1.lo,-0.09716744422710925,P1.lo,-0.09716744422710925,1e-07,True
+P1.hi,-0.012397597002499802,P1.hi,-0.012397597002499802,1e-07,True
+P1.p_t,0.001527529158391074,P1.p_t,0.001527529158391074,1e-07,True
+P1.n,20.0,P1.n,20.0,1e-07,True
+P1.p_signflip(exact vs ledger Monte Carlo/exact),0.00115203857421875,P1.p_signflip,0.0010299948500257499,0.005,True
+P2.mean,-0.12691054298140664,P2.mean,-0.12691054298140664,1e-07,True
+P2.se,0.013384179560085951,P2.se,0.013384179560085951,1e-07,True
+P2.lo,-0.16520180546379612,P2.lo,-0.16520180546379612,1e-07,True
+P2.hi,-0.08861928049901716,P2.hi,-0.08861928049901716,1e-07,True
+P2.p_t,1.2308081560024485e-08,P2.p_t,1.2308081560024485e-08,1e-07,True
+P2.n,20.0,P2.n,20.0,1e-07,True
+P2.p_signflip(exact vs ledger Monte Carlo/exact),1.9073486328125e-06,P2.p_signflip,4.9999750001249995e-06,0.005,True
+P3.mean,-0.12309235417269049,P3.mean,-0.12309235417269049,1e-07,True
+P3.se,0.009526349689826514,P3.se,0.009526349689826514,1e-07,True
+P3.lo,-0.15034661767345855,P3.lo,-0.15034661767345855,1e-07,True
+P3.hi,-0.09583809067192241,P3.hi,-0.09583809067192241,1e-07,True
+P3.p_t,7.355828513593714e-11,P3.p_t,7.355828513593714e-11,1e-07,True
+P3.n,20.0,P3.n,20.0,1e-07,True
+P3.p_signflip(exact vs ledger Monte Carlo/exact),1.9073486328125e-06,P3.p_signflip,4.9999750001249995e-06,0.005,True
+P4.mean,0.02288433618910557,P4.mean,0.02288433618910557,1e-07,True
+P4.se,0.0007119445794742371,P4.se,0.0007119445794742371,1e-07,True
+P4.lo,0.02067317407547161,P4.lo,0.02067317407547161,1e-07,True
+P4.hi,0.02509549830273953,P4.hi,0.02509549830273953,1e-07,True
+P4.p_t,3.1454417710407454e-12,P4.p_t,3.1454417710407454e-12,1e-07,True
+P4.n,12.0,P4.n,12.0,1e-07,True
+P4.p_signflip(exact vs ledger Monte Carlo/exact),0.00048828125,P4.p_signflip,0.00043999780001099996,0.005,True
+P5.mean,0.15223137785554258,P5.mean,0.15223137785554258,1e-07,True
+P5.se,0.04669372631452538,P5.se,0.04669372631452538,1e-07,True
+P5.lo,0.018643680338215896,P5.lo,0.018643680338215896,1e-07,True
+P5.hi,0.28581907537286927,P5.hi,0.28581907537286927,1e-07,True
+P5.p_t,0.004118103190368319,P5.p_t,0.004118103190368319,1e-07,True
+P5.n,20.0,P5.n,20.0,1e-07,True
+P5.p_signflip(exact vs ledger Monte Carlo/exact),0.0078125,P5.p_signflip,0.00816995915020425,0.005,True
+P4.p_holm,1.5727208855203728e-11,P4.p_holm,1.5727208855203728e-11,1e-07,True
+P3.p_holm,2.942331405437486e-10,P3.p_holm,2.942331405437486e-10,1e-07,True
+P2.p_holm,3.6924244680073455e-08,P2.p_holm,3.6924244680073455e-08,1e-07,True
+P1.p_holm,0.003055058316782148,P1.p_holm,0.003055058316782148,1e-07,True
+P5.p_holm,0.004118103190368319,P5.p_holm,0.004118103190368319,1e-07,True
+gate test/ltt net-harm cohorts,0.0,wc.gate.test.gbm.n256.ltt.cohorts_selected_set_net_harmful,0.0,1e-09,True
+gate test/ltt coverage mean,0.10896466937870142,wc.gate.test.gbm.n256.ltt.coverage_mean,0.10896466937870142,1e-09,True
+gate test/point net-harm cohorts,0.0,wc.gate.test.gbm.n256.point.cohorts_selected_set_net_harmful,0.0,1e-09,True
+gate test/point coverage mean,0.6775451727512817,wc.gate.test.gbm.n256.point.coverage_mean,0.6775451727512817,1e-09,True
+gate test/boot_q10 net-harm cohorts,0.0,wc.gate.test.gbm.n256.boot_q10.cohorts_selected_set_net_harmful,0.0,1e-09,True
+gate test/boot_q10 coverage mean,0.18353469117234242,wc.gate.test.gbm.n256.boot_q10.coverage_mean,0.18353469117234242,1e-09,True
+gate delay025/ltt net-harm cohorts,8.0,wc.gate.delay025.gbm.n256.ltt.cohorts_selected_set_net_harmful,8.0,1e-09,True
+gate delay025/ltt coverage mean,0.10424333753058335,wc.gate.delay025.gbm.n256.ltt.coverage_mean,0.10424333753058335,1e-09,True
+gate delay025/point net-harm cohorts,20.0,wc.gate.delay025.gbm.n256.point.cohorts_selected_set_net_harmful,20.0,1e-09,True
+gate delay025/point coverage mean,0.6641137023090697,wc.gate.delay025.gbm.n256.point.coverage_mean,0.6641137023090697,1e-09,True
+gate delay025/ltt_recal net-harm cohorts,0.0,wc.gate.delay025.gbm.n256.ltt_recal.cohorts_selected_set_net_harmful,0.0,1e-09,True
+gate delay025/ltt_recal coverage mean,0.0,wc.gate.delay025.gbm.n256.ltt_recal.coverage_mean,0.0,1e-09,True
+gate delay025/boot_q10 net-harm cohorts,20.0,wc.gate.delay025.gbm.n256.boot_q10.cohorts_selected_set_net_harmful,20.0,1e-09,True
+gate delay025/boot_q10 coverage mean,0.18045822994934796,wc.gate.delay025.gbm.n256.boot_q10.coverage_mean,0.18045822994934796,1e-09,True
+gate delay010/ltt net-harm cohorts,8.0,wc.gate.delay010.gbm.n256.ltt.cohorts_selected_set_net_harmful,8.0,1e-09,True
+gate delay010/ltt coverage mean,0.10740335172333637,wc.gate.delay010.gbm.n256.ltt.coverage_mean,0.10740335172333637,1e-09,True
+gate delay010/point net-harm cohorts,20.0,wc.gate.delay010.gbm.n256.point.cohorts_selected_set_net_harmful,20.0,1e-09,True
+gate delay010/point coverage mean,0.6668828319407306,wc.gate.delay010.gbm.n256.point.coverage_mean,0.6668828319407306,1e-09,True
+gate delay010/ltt_recal net-harm cohorts,0.0,wc.gate.delay010.gbm.n256.ltt_recal.cohorts_selected_set_net_harmful,0.0,1e-09,True
+gate delay010/ltt_recal coverage mean,0.0,wc.gate.delay010.gbm.n256.ltt_recal.coverage_mean,0.0,1e-09,True
+gate delay010/boot_q10 net-harm cohorts,20.0,wc.gate.delay010.gbm.n256.boot_q10.cohorts_selected_set_net_harmful,20.0,1e-09,True
+gate delay010/boot_q10 coverage mean,0.17927293406570013,wc.gate.delay010.gbm.n256.boot_q10.coverage_mean,0.17927293406570013,1e-09,True
+gate sgain125/ltt net-harm cohorts,3.0,wc.gate.sgain125.gbm.n256.ltt.cohorts_selected_set_net_harmful,3.0,1e-09,True
+gate sgain125/ltt coverage mean,0.07552626520278431,wc.gate.sgain125.gbm.n256.ltt.coverage_mean,0.07552626520278431,1e-09,True
+gate sgain125/point net-harm cohorts,3.0,wc.gate.sgain125.gbm.n256.point.cohorts_selected_set_net_harmful,3.0,1e-09,True
+gate sgain125/point coverage mean,0.620879603159999,wc.gate.sgain125.gbm.n256.point.coverage_mean,0.620879603159999,1e-09,True
+gate sgain125/ltt_recal net-harm cohorts,0.0,wc.gate.sgain125.gbm.n256.ltt_recal.cohorts_selected_set_net_harmful,0.0,1e-09,True
+gate sgain125/ltt_recal coverage mean,0.04708742129781378,wc.gate.sgain125.gbm.n256.ltt_recal.coverage_mean,0.04708742129781378,1e-09,True
+gate sgain125/boot_q10 net-harm cohorts,9.0,wc.gate.sgain125.gbm.n256.boot_q10.cohorts_selected_set_net_harmful,9.0,1e-09,True
+gate sgain125/boot_q10 coverage mean,0.11252466586844401,wc.gate.sgain125.gbm.n256.boot_q10.coverage_mean,0.11252466586844401,1e-09,True
+C4 tben-prog count mean,-0.14668964006127871,wc.refined.tben_minus_prog.count.mean,-0.1466896400612787,1e-09,True
+C4 tben-random count mean,-0.10667592047574914,wc.refined.tben_minus_random.count.mean,-0.1066759204757492,1e-09,True
+C4 prog-random count mean,0.04001371958552957,wc.refined.prog_minus_random.count.mean,0.0400137195855294,1e-09,True
+C4 oracle_tau-random count mean,-0.3528927312871625,wc.refined.oracle_tau_minus_random.count.mean,-0.3528927312871626,1e-09,True
+C4 tben-prog dose mean,-0.2711628775338736,wc.refined.tben_minus_prog.dose.mean,-0.2711628775338736,1e-09,True
+C4 tben-random dose mean,-0.11605196087281366,wc.refined.tben_minus_random.dose.mean,-0.1160519608728137,1e-09,True
+C4 prog-random dose mean,0.15511091666105992,wc.refined.prog_minus_random.dose.mean,0.1551109166610598,1e-09,True
+C4 oracle_tau-random dose mean,-0.35179839533786705,wc.refined.oracle_tau_minus_random.dose.mean,-0.3517983953378671,1e-09,True
+c3 adequacy decision re-derived,1.0,,1.0,0.0,True
+c3b adequacy decision re-derived,1.0,,1.0,0.0,True

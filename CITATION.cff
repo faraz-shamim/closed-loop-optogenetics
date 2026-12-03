@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "Learning whom to stimulate in closed-loop optogenetics: a pre-registered multi-simulator evaluation of benefit ranking, dose-matched allocation and certified abstention"
+authors:
+  - family-names: Shamim
+    given-names: Faraz
+    affiliation: "KIST Medical College and Teaching Hospital"
+    email: f.raz.sh10@gmail.com
+  - family-names: Hussain
+    given-names: Raziya Akhtar
+    affiliation: "KIST Medical College and Teaching Hospital"
+    email: raziya.hussain2027@gmail.com
+  - family-names: Gurung
+    given-names: Rohan
+    affiliation: "KIST Medical College and Teaching Hospital"
+    email: gurungrohan98053@gmail.com
+  - family-names: Bhattarai
+    given-names: Durgadatta
+    affiliation: "KIST Medical College and Teaching Hospital"
+    email: durgadatta13579@gmail.com
+date-released: 2026-12-02
+license: MIT
+keywords:
+  - optogenetics
+  - closed-loop stimulation
+  - treatment-effect heterogeneity
+  - policy learning
+  - certified abstention
+  - simulation study

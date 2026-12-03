@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+.docvenv/
+build/
+paper/pdf/
+.ipynb_checkpoints/
+~$*.docx

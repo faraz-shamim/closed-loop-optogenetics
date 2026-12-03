@@ -1,0 +1,325 @@
+{
+ "opto-v3-c1-wc-a-a01": {
+  "kernel": "opto-v3-c1-wc-a-a01",
+  "package_sha256": "edbd90f1c53aa928c0f38e4b75673948c27e109ec1a6777f52a4b4a5c235d583",
+  "main_sha256": "c3daaa4640c883a797177a770b324fe8ccdd546f07053c56b362f50c1f0109d6",
+  "status": "completed",
+  "cohorts": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "seed_stage": 100,
+  "elapsed_s": 3791.6499564647675,
+  "outputs": {
+   "cal.csv.gz": "f7fc1c5b73441f58c946f07f0f2d766a2993cb8ae963075467eb2bb294b21815",
+   "cohort_counts.csv": "a2217ef41b9e9c1333f32964640908c1f7de2bcc1054c451e928c2431b9a0704",
+   "fit.csv.gz": "ab52f452d22530e5366a75d5162e7ca854a0cffedc1d78d1aeea8a94adf71ed3",
+   "front.csv.gz": "bf0135c2ceb2d640ebe8e0c2f96e7ae18f57a7e8a8624993141379e9d538f004",
+   "gate.csv.gz": "f4078cb5c843a2caddd3c2e5f5a74269e7a2e4992aee104a77925ceed5a6ac48",
+   "rank.csv.gz": "6bd67c6d970e20061dc70ca8b8e9708479f1bc8899a3f125b3499b9f2bae2319",
+   "test_history_level.csv.gz": "08c1c81fef063c936aa2605fb077a4bb1ab15ecc133e5e548e9110aa79531e76"
+  },
+  "env": {
+   "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+   "numpy": "2.1.3",
+   "scipy": "1.16.3",
+   "numba": "0.61.2",
+   "sklearn": "1.6.1",
+   "pandas": "2.3.3",
+   "docker_image": "gcr.io/kaggle-images/python@sha256:0717e81990be591f8c5f98f033d29ab23e9ffde057e5b3a6bd4371f93969e962"
+  },
+  "gate_result": null
+ },
+ "opto-v3-c1-wc-b-a01": {
+  "kernel": "opto-v3-c1-wc-b-a01",
+  "package_sha256": "edbd90f1c53aa928c0f38e4b75673948c27e109ec1a6777f52a4b4a5c235d583",
+  "main_sha256": "c3daaa4640c883a797177a770b324fe8ccdd546f07053c56b362f50c1f0109d6",
+  "status": "completed",
+  "cohorts": [
+   4,
+   5,
+   6,
+   7
+  ],
+  "seed_stage": 100,
+  "elapsed_s": 3875.526463508606,
+  "outputs": {
+   "cal.csv.gz": "20f468b5171d618afc19b4b7c8cc69c2e2b4a26a319da5e767ec7e51d2682b16",
+   "cohort_counts.csv": "27cc410720e2cfa085cf6e465087c5f45799fb23073c312f3bbf49d553553799",
+   "fit.csv.gz": "ba04a114b74230199f9824b9e4e42f69df34732341dc1e42e0a75ab13f85ee57",
+   "front.csv.gz": "a87affdfab709cfa4382ed0f3064daa4b6891978b593b92b4b23ecdfedf9a130",
+   "gate.csv.gz": "340910d0689984025545d722806f78ad71c5dfff0638f5dc043d5deff8004db5",
+   "rank.csv.gz": "8ee6e9de1ee1e332249d5520b660b648b7ac560ad2f9701235951b39627cf99c",
+   "test_history_level.csv.gz": "bf4107ff5b08f6fdeb211b12df2015a394cf06fcc34780cc8a06a634116f3786"
+  },
+  "env": {
+   "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+   "numpy": "2.1.3",
+   "scipy": "1.16.3",
+   "numba": "0.61.2",
+   "sklearn": "1.6.1",
+   "pandas": "2.3.3",
+   "docker_image": "gcr.io/kaggle-images/python@sha256:0717e81990be591f8c5f98f033d29ab23e9ffde057e5b3a6bd4371f93969e962"
+  },
+  "gate_result": null
+ },
+ "opto-v3-c1-wc-c-a01": {
+  "kernel": "opto-v3-c1-wc-c-a01",
+  "package_sha256": "edbd90f1c53aa928c0f38e4b75673948c27e109ec1a6777f52a4b4a5c235d583",
+  "main_sha256": "c3daaa4640c883a797177a770b324fe8ccdd546f07053c56b362f50c1f0109d6",
+  "status": "completed",
+  "cohorts": [
+   8,
+   9,
+   10,
+   11
+  ],
+  "seed_stage": 100,
+  "elapsed_s": 2446.904751062393,
+  "outputs": {
+   "cal.csv.gz": "148ba71c3cf53281d9b3bae2b2612ed6fd2de0bea51e025b8842419d6b9e7b52",
+   "cohort_counts.csv": "0145ba38d48fb1360acb19e388704a9a6bccd8ed2306c93739afc6e5060af2ca",
+   "fit.csv.gz": "fa34da895373d9efe116191da1bb3a20297897f5abcabca0f2745cf7dd8fc509",
+   "front.csv.gz": "75ec42789fed345cd570ad291ce4ad2cebd605fc7d734b36b7bdee21c3d8119c",
+   "gate.csv.gz": "a7fd0892a86bb4bf0f0deda0de1f8362a5cb0d1a11703df7e90d92264759ac35",
+   "rank.csv.gz": "14ef1f3431585c1741b7effe020eba1569bed7ee124cc25fc27494060a306bca",
+   "test_history_level.csv.gz": "f8e30a98217df13a2e2acb6fa653ce0f0129b88d4a26d59b251714e2ab8967ad"
+  },
+  "env": {
+   "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+   "numpy": "2.1.3",
+   "scipy": "1.16.3",
+   "numba": "0.61.2",
+   "sklearn": "1.6.1",
+   "pandas": "2.3.3",
+   "docker_image": "gcr.io/kaggle-images/python@sha256:0717e81990be591f8c5f98f033d29ab23e9ffde057e5b3a6bd4371f93969e962"
+  },
+  "gate_result": null
+ },
+ "opto-v3-c1-wc-d-a01": {
+  "kernel": "opto-v3-c1-wc-d-a01",
+  "package_sha256": "edbd90f1c53aa928c0f38e4b75673948c27e109ec1a6777f52a4b4a5c235d583",
+  "main_sha256": "c3daaa4640c883a797177a770b324fe8ccdd546f07053c56b362f50c1f0109d6",
+  "status": "completed",
+  "cohorts": [
+   12,
+   13,
+   14,
+   15
+  ],
+  "seed_stage": 100,
+  "elapsed_s": 2831.0286922454834,
+  "outputs": {
+   "cal.csv.gz": "eae67812a55b69528822da627e4c86968a81c4bf965aa4cbec90ea8c61012711",
+   "cohort_counts.csv": "614a5a21c03c0dd1bfe7e69439f285cc1afcbe1a392f6e73a1d901b0fcd39bbf",
+   "fit.csv.gz": "a4382d345e0f9316ecdcc6276ac8e6ee090095b116e257835c4c37f95aec86d1",
+   "front.csv.gz": "42cd09f98316d9c27868a54cdba403fde057ac2747bf51b2c1f50760a26ec250",
+   "gate.csv.gz": "75e40859db74f679633aa2c37591c4df87595c015179f45f04ea1f6de97a0f27",
+   "rank.csv.gz": "4ecda27a793db485041145d23477b203d55dba733a05bf5d359d011fd1c47f4a",
+   "test_history_level.csv.gz": "4c56f38f954672a89e2dc5504944e153448ef84b09446ef378a372f19293f86a"
+  },
+  "env": {
+   "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+   "numpy": "2.1.3",
+   "scipy": "1.16.3",
+   "numba": "0.61.2",
+   "sklearn": "1.6.1",
+   "pandas": "2.3.3",
+   "docker_image": "gcr.io/kaggle-images/python@sha256:0717e81990be591f8c5f98f033d29ab23e9ffde057e5b3a6bd4371f93969e962"
+  },
+  "gate_result": null
+ },
+ "opto-v3-c1-wc-e-a01": {
+  "kernel": "opto-v3-c1-wc-e-a01",
+  "package_sha256": "edbd90f1c53aa928c0f38e4b75673948c27e109ec1a6777f52a4b4a5c235d583",
+  "main_sha256": "c3daaa4640c883a797177a770b324fe8ccdd546f07053c56b362f50c1f0109d6",
+  "status": "completed",
+  "cohorts": [
+   16,
+   17,
+   18,
+   19
+  ],
+  "seed_stage": 100,
+  "elapsed_s": 3804.712507247925,
+  "outputs": {
+   "cal.csv.gz": "479a144da998f574388e15d77426d479985408b8d938f41175995b109da61564",
+   "cohort_counts.csv": "460f7e7747b2da5d00d10c3954baec5a011ee3487bdb6574d8199a5601052d82",
+   "fit.csv.gz": "a469c33ed5ba1048234be06a4f230cd5dcb1dc57f8e2d0c73d90d250e6602ead",
+   "front.csv.gz": "8ca8885c8652f9530dcd2b1e6572d6800c7efc42af55b82853a0d8baf70fcfc2",
+   "gate.csv.gz": "958853c8d01c1be7fef730805ebe6dab27356b655a41ddb21495a6ea1989eff0",
+   "rank.csv.gz": "b062d03bc0fec786fa9f9725fc8eb40bea72841a0cc739820f9de18911e2c877",
+   "test_history_level.csv.gz": "3f4ebcdaaaf141c7cb1d93e428d5070f627cbe3ec21603f6617e21350b4f29c4"
+  },
+  "env": {
+   "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+   "numpy": "2.1.3",
+   "scipy": "1.16.3",
+   "numba": "0.61.2",
+   "sklearn": "1.6.1",
+   "pandas": "2.3.3",
+   "docker_image": "gcr.io/kaggle-images/python@sha256:0717e81990be591f8c5f98f033d29ab23e9ffde057e5b3a6bd4371f93969e962"
+  },
+  "gate_result": null
+ },
+ "opto-v3-c3-epi-ctla-a01": {
+  "kernel": "opto-v3-c3-epi-ctla-a01",
+  "package_sha256": "edbd90f1c53aa928c0f38e4b75673948c27e109ec1a6777f52a4b4a5c235d583",
+  "main_sha256": "c81d1c7b0fc9f821ee263d9e7aeadd70e9638540f7d60aaa9edffa2ac975aadb",
+  "status": "completed",
+  "cohorts": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "seed_stage": 200,
+  "elapsed_s": 2722.2918467521667,
+  "outputs": {
+   "EPI_ADEQUACY_GATE.json": "18e3d73260fbcf5453e89a81a3ac712c5d10f16b979e80d350c9c17ca00cdce9",
+   "adequacy_rows.csv": "15db4b58e5bd3a099113571e13115eababec30151f0490712f85d29a860d5ab1",
+   "cal.csv.gz": "e7c9c5e9dda56755fcce1641ba9f829f4099652fe95fb6f3ea53c98b7c123199",
+   "cohort_counts.csv": "85acd983bae38a86a1f4807dee583fd1897e42b99357fe03a9c2f5a45c3c5dd8",
+   "fit.csv.gz": "f39ce52462a2cece6af2b1a6e1a53947cdc1faaed3e7b235bf1b8322b8f20883",
+   "front.csv.gz": "5476d938eb3ce3687bb800f6f86dca994a8d6addcf21c15b3dfac7b02f2aa6ff",
+   "gate.csv.gz": "c20bb54c4c6403dc8bc06847d6c79b7df3861db3c110a76da1927fb39e289198",
+   "rank.csv.gz": "dfaa25185bd16e8db091159a033ccb4e1f964d1f7cee110219a81a9dc197171d",
+   "zero_shot.csv.gz": "dc8eb3ba749a1e9878c6876c88f7289b37922c09a1f69991a99fa4805f946bff"
+  },
+  "env": null,
+  "gate_result": {
+   "rule": "pass iff, on 100 fresh regimes x 2 histories x 4 paired futures, regime-clustered mean differences (sub2 minus sub8) of untreated duration, treated duration and benefit each have |mean| < 0.05 s-eq and eligibility agreement >= 0.95; fixed before any confirmatory Epileptor outcome",
+   "stage": 201,
+   "d_y0": {
+    "n": 80,
+    "mean": 0.016173437500000016,
+    "se": 0.01993918953072957,
+    "lo": -0.023514526493259028,
+    "hi": 0.055861401493259064,
+    "p_t": 0.4197234177712035,
+    "level": 0.95
+   },
+   "d_y1": {
+    "n": 80,
+    "mean": 0.01701718750000001,
+    "se": 0.025243591815116057,
+    "lo": -0.03322892513536129,
+    "hi": 0.0672633001353613,
+    "p_t": 0.502203403229939,
+    "level": 0.95
+   },
+   "d_tau": {
+    "n": 80,
+    "mean": -0.0008437499999999945,
+    "se": 0.013394400911252465,
+    "lo": -0.027504638109709083,
+    "hi": 0.025817138109709096,
+    "p_t": 0.9499313977348534,
+    "level": 0.95
+   },
+   "eligibility_agreement": 0.97,
+   "passed": true
+  }
+ },
+ "opto-v3-c3-epi-ctlb-a01": {
+  "kernel": "opto-v3-c3-epi-ctlb-a01",
+  "package_sha256": "edbd90f1c53aa928c0f38e4b75673948c27e109ec1a6777f52a4b4a5c235d583",
+  "main_sha256": "c81d1c7b0fc9f821ee263d9e7aeadd70e9638540f7d60aaa9edffa2ac975aadb",
+  "status": "completed",
+  "cohorts": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "seed_stage": 200,
+  "elapsed_s": 2601.1598892211914,
+  "outputs": {
+   "EPI_ADEQUACY_GATE.json": "d808911aafa2d4ecc612eeacb8251e2448b25d8559a64606d96a3d08775c4cd3",
+   "adequacy_rows.csv": "d4de383a956c05f34122a6a6ceb83c58f397b50c2e0112346d8f516cddf1b6d3",
+   "cal.csv.gz": "7f4325bfd1ab8115e1f97fdea61e38c03aec18e94fc4c0924b9c96cbd28d24ee",
+   "cohort_counts.csv": "85acd983bae38a86a1f4807dee583fd1897e42b99357fe03a9c2f5a45c3c5dd8",
+   "fit.csv.gz": "0ddadda86336a588c3127e699322dcdcfe16e62628d1a0f9f5793b690044ef4c",
+   "front.csv.gz": "35d5e0635e408e25dc77b3274212015de4adc7ff4f8c2d196cd76acb7762f1dd",
+   "gate.csv.gz": "6e49fc5a2ea1048b84a65f13e25366dabc019c86e8d99292409d891653c6f635",
+   "rank.csv.gz": "69107848ca193af4d1afed8cfb05f99d75d99f75009f17943b3ca7b57b6113ec",
+   "zero_shot.csv.gz": "1c73d89008e233b6822f9bac8abb0d736b33e03dddcfdd9950d39c1fa6dd1bad"
+  },
+  "env": null,
+  "gate_result": {
+   "rule": "pass iff, on 100 fresh regimes x 2 histories x 4 paired futures, regime-clustered mean differences (sub2 minus sub8) of untreated duration, treated duration and benefit each have |mean| < 0.05 s-eq and eligibility agreement >= 0.95; fixed before any confirmatory Epileptor outcome",
+   "stage": 201,
+   "d_y0": {
+    "n": 80,
+    "mean": 0.016173437500000016,
+    "se": 0.01993918953072957,
+    "lo": -0.023514526493259028,
+    "hi": 0.055861401493259064,
+    "p_t": 0.4197234177712035,
+    "level": 0.95
+   },
+   "d_y1": {
+    "n": 80,
+    "mean": 0.018240624999999983,
+    "se": 0.02522379898979633,
+    "lo": -0.03196609100204262,
+    "hi": 0.06844734100204258,
+    "p_t": 0.4717225603996593,
+    "level": 0.95
+   },
+   "d_tau": {
+    "n": 80,
+    "mean": -0.002067187499999969,
+    "se": 0.021730607186304592,
+    "lo": -0.04532087914240828,
+    "hi": 0.04118650414240834,
+    "p_t": 0.9244541029883472,
+    "level": 0.95
+   },
+   "eligibility_agreement": 0.97,
+   "passed": true
+  }
+ },
+ "opto-v3-c4-wc-refined-a01": {
+  "kernel": "opto-v3-c4-wc-refined-a01",
+  "package_sha256": "edbd90f1c53aa928c0f38e4b75673948c27e109ec1a6777f52a4b4a5c235d583",
+  "main_sha256": "1e8b7b9e0a2da8f7b7fc8f6a5d65a14dff3f4234c4884d94aa0715fbc3750ee2",
+  "status": "completed",
+  "cohorts": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "seed_stage": 101,
+  "elapsed_s": 13003.324431657791,
+  "outputs": {
+   "c4_contrasts.csv": "e2be5c576c191e45afc79272cfa801b259b26d34dead77c77bc3c62bf02e5de3",
+   "rank.csv.gz": "75e09499cf3aae50544a6778449c271ab5a3e78a856d8f129e265f118fc79dde"
+  },
+  "env": null,
+  "gate_result": null
+ }
+}

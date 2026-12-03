@@ -1,0 +1,53 @@
+[{"stream_name":"stdout","time":33.588824766,"data":"{\n"}
+,{"stream_name":"stdout","time":33.588862449,"data":" \"rule\": \"pass iff, on 100 fresh regimes x 2 histories x 4 paired futures, regime-clustered mean differences (sub2 minus sub8) of untreated duration, treated duration and benefit each have |mean| \u003c 0.05 s-eq and eligibility agreement \u003e= 0.95; fixed before any confirmatory Epileptor outcome\",\n"}
+,{"stream_name":"stdout","time":33.588871062,"data":" \"stage\": 201,\n"}
+,{"stream_name":"stdout","time":33.588874619,"data":" \"d_y0\": {\n"}
+,{"stream_name":"stdout","time":33.588878382,"data":"  \"n\": 80,\n"}
+,{"stream_name":"stdout","time":33.588881785,"data":"  \"mean\": 0.016173437500000016,\n"}
+,{"stream_name":"stdout","time":33.588885938,"data":"  \"se\": 0.01993918953072957,\n"}
+,{"stream_name":"stdout","time":33.588889616,"data":"  \"lo\": -0.023514526493259028,\n"}
+,{"stream_name":"stdout","time":33.588893161,"data":"  \"hi\": 0.055861401493259064,\n"}
+,{"stream_name":"stdout","time":33.588897119,"data":"  \"p_t\": 0.4197234177712035,\n"}
+,{"stream_name":"stdout","time":33.588900959,"data":"  \"level\": 0.95\n"}
+,{"stream_name":"stdout","time":33.588904222,"data":" },\n"}
+,{"stream_name":"stdout","time":33.588907817,"data":" \"d_y1\": {\n"}
+,{"stream_name":"stdout","time":33.588911367,"data":"  \"n\": 80,\n"}
+,{"stream_name":"stdout","time":33.588915138,"data":"  \"mean\": 0.018240624999999983,\n"}
+,{"stream_name":"stdout","time":33.588918337,"data":"  \"se\": 0.02522379898979633,\n"}
+,{"stream_name":"stdout","time":33.588921751,"data":"  \"lo\": -0.03196609100204262,\n"}
+,{"stream_name":"stdout","time":33.588925212,"data":"  \"hi\": 0.06844734100204258,\n"}
+,{"stream_name":"stdout","time":33.588929003,"data":"  \"p_t\": 0.4717225603996593,\n"}
+,{"stream_name":"stdout","time":33.588932922,"data":"  \"level\": 0.95\n"}
+,{"stream_name":"stdout","time":33.58893654,"data":" },\n"}
+,{"stream_name":"stdout","time":33.588940292,"data":" \"d_tau\": {\n"}
+,{"stream_name":"stdout","time":33.588944128,"data":"  \"n\": 80,\n"}
+,{"stream_name":"stdout","time":33.588953274,"data":"  \"mean\": -0.002067187499999969,\n"}
+,{"stream_name":"stdout","time":33.588956903,"data":"  \"se\": 0.021730607186304592,\n"}
+,{"stream_name":"stdout","time":33.588960837,"data":"  \"lo\": -0.04532087914240828,\n"}
+,{"stream_name":"stdout","time":33.588964387,"data":"  \"hi\": 0.04118650414240834,\n"}
+,{"stream_name":"stdout","time":33.588967967,"data":"  \"p_t\": 0.9244541029883472,\n"}
+,{"stream_name":"stdout","time":33.588971659,"data":"  \"level\": 0.95\n"}
+,{"stream_name":"stdout","time":33.588975319,"data":" },\n"}
+,{"stream_name":"stdout","time":33.588978733,"data":" \"eligibility_agreement\": 0.97,\n"}
+,{"stream_name":"stdout","time":33.588982605,"data":" \"passed\": true\n"}
+,{"stream_name":"stdout","time":33.588986898,"data":"}\n"}
+,{"stream_name":"stdout","time":665.945862512,"data":"generated {'cohort': 0, 'train_hist': 4096, 'train_elig': 2259, 'cal_elig': 570, 'test_hist': 1024, 'test_elig': 548, 'fail_train': 0.0, 'fail_test': 0.0, 'prefix_fail': 0} t=657s\n"}
+,{"stream_name":"stdout","time":665.945978676,"data":"generated {'cohort': 1, 'train_hist': 4096, 'train_elig': 2249, 'cal_elig': 550, 'test_hist': 1024, 'test_elig': 530, 'fail_train': 0.0, 'fail_test': 0.0, 'prefix_fail': 0} t=657s\n"}
+,{"stream_name":"stdout","time":665.945984716,"data":"generated {'cohort': 2, 'train_hist': 4096, 'train_elig': 2293, 'cal_elig': 565, 'test_hist': 1024, 'test_elig': 548, 'fail_train': 0.0, 'fail_test': 0.0, 'prefix_fail': 0} t=657s\n"}
+,{"stream_name":"stdout","time":665.945988409,"data":"generated {'cohort': 3, 'train_hist': 4096, 'train_elig': 2189, 'cal_elig': 538, 'test_hist': 1024, 'test_elig': 567, 'fail_train': 0.0, 'fail_test': 0.0, 'prefix_fail': 0} t=657s\n"}
+,{"stream_name":"stdout","time":1527.834619445,"data":"generated {'cohort': 4, 'train_hist': 4096, 'train_elig': 2269, 'cal_elig': 587, 'test_hist': 1024, 'test_elig': 555, 'fail_train': 0.0, 'fail_test': 0.0, 'prefix_fail': 0} t=1519s\n"}
+,{"stream_name":"stdout","time":1527.834930165,"data":"generated {'cohort': 5, 'train_hist': 4096, 'train_elig': 2282, 'cal_elig': 535, 'test_hist': 1024, 'test_elig': 567, 'fail_train': 0.0, 'fail_test': 0.0, 'prefix_fail': 0} t=1519s\n"}
+,{"stream_name":"stdout","time":1527.834944679,"data":"generated {'cohort': 6, 'train_hist': 4096, 'train_elig': 2231, 'cal_elig': 570, 'test_hist': 1024, 'test_elig': 588, 'fail_train': 0.0, 'fail_test': 0.0, 'prefix_fail': 0} t=1519s\n"}
+,{"stream_name":"stdout","time":1527.834950559,"data":"generated {'cohort': 7, 'train_hist': 4096, 'train_elig': 2232, 'cal_elig': 555, 'test_hist': 1024, 'test_elig': 535, 'fail_train': 0.0, 'fail_test': 0.0, 'prefix_fail': 0} t=1519s\n"}
+,{"stream_name":"stdout","time":2389.476372853,"data":"generated {'cohort': 8, 'train_hist': 4096, 'train_elig': 2209, 'cal_elig': 556, 'test_hist': 1024, 'test_elig': 549, 'fail_train': 0.0, 'fail_test': 0.0, 'prefix_fail': 0} t=2381s\n"}
+,{"stream_name":"stdout","time":2389.476598228,"data":"generated {'cohort': 9, 'train_hist': 4096, 'train_elig': 2259, 'cal_elig': 595, 'test_hist': 1024, 'test_elig': 577, 'fail_train': 0.0, 'fail_test': 0.0, 'prefix_fail': 0} t=2381s\n"}
+,{"stream_name":"stdout","time":2389.476611153,"data":"generated {'cohort': 10, 'train_hist': 4096, 'train_elig': 2243, 'cal_elig': 577, 'test_hist': 1024, 'test_elig': 598, 'fail_train': 0.0, 'fail_test': 0.0, 'prefix_fail': 0} t=2381s\n"}
+,{"stream_name":"stdout","time":2389.476617556,"data":"generated {'cohort': 11, 'train_hist': 4096, 'train_elig': 2199, 'cal_elig': 564, 'test_hist': 1024, 'test_elig': 591, 'fail_train': 0.0, 'fail_test': 0.0, 'prefix_fail': 0} t=2381s\n"}
+,{"stream_name":"stdout","time":2609.660841401,"data":"C3 COMPLETE B t=2601s\n"}
+,{"stream_name":"stderr","time":2613.799811042,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":2613.799847182,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":2614.162662652,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":2614.162700418,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":2615.180321539,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":2616.64857265,"data":"[NbConvertApp] Writing 520195 bytes to __results__.html\n"}
+]

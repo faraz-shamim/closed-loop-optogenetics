@@ -1,0 +1,97 @@
+{
+ "kernel": "opto-v3-c3-epi-ctla-a01",
+ "package_sha256": "edbd90f1c53aa928c0f38e4b75673948c27e109ec1a6777f52a4b4a5c235d583",
+ "main_sha256": "c81d1c7b0fc9f821ee263d9e7aeadd70e9638540f7d60aaa9edffa2ac975aadb",
+ "stage": "confirmatory",
+ "protocol": "OPTO-V3-EXT-20261116",
+ "controller": "A",
+ "config": {
+  "model": "epi",
+  "s_lfp": 6.75,
+  "act_scale": 0.1,
+  "phase": 3.141592653589793
+ },
+ "cohorts": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "seed_stage": 200,
+ "design": {
+  "train": 1024,
+  "cal": 256,
+  "test": 256,
+  "hpr": 4,
+  "P": 16,
+  "C": 16
+ },
+ "gate_result": {
+  "rule": "pass iff, on 100 fresh regimes x 2 histories x 4 paired futures, regime-clustered mean differences (sub2 minus sub8) of untreated duration, treated duration and benefit each have |mean| < 0.05 s-eq and eligibility agreement >= 0.95; fixed before any confirmatory Epileptor outcome",
+  "stage": 201,
+  "d_y0": {
+   "n": 80,
+   "mean": 0.016173437500000016,
+   "se": 0.01993918953072957,
+   "lo": -0.023514526493259028,
+   "hi": 0.055861401493259064,
+   "p_t": 0.4197234177712035,
+   "level": 0.95
+  },
+  "d_y1": {
+   "n": 80,
+   "mean": 0.01701718750000001,
+   "se": 0.025243591815116057,
+   "lo": -0.03322892513536129,
+   "hi": 0.0672633001353613,
+   "p_t": 0.502203403229939,
+   "level": 0.95
+  },
+  "d_tau": {
+   "n": 80,
+   "mean": -0.0008437499999999945,
+   "se": 0.013394400911252465,
+   "lo": -0.027504638109709083,
+   "hi": 0.025817138109709096,
+   "p_t": 0.9499313977348534,
+   "level": 0.95
+  },
+  "eligibility_agreement": 0.97,
+  "passed": true
+ },
+ "elapsed_s": 2722.2918467521667,
+ "completed_cohorts": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "outputs": {
+  "EPI_ADEQUACY_GATE.json": "18e3d73260fbcf5453e89a81a3ac712c5d10f16b979e80d350c9c17ca00cdce9",
+  "adequacy_rows.csv": "15db4b58e5bd3a099113571e13115eababec30151f0490712f85d29a860d5ab1",
+  "cal.csv.gz": "e7c9c5e9dda56755fcce1641ba9f829f4099652fe95fb6f3ea53c98b7c123199",
+  "cohort_counts.csv": "85acd983bae38a86a1f4807dee583fd1897e42b99357fe03a9c2f5a45c3c5dd8",
+  "fit.csv.gz": "f39ce52462a2cece6af2b1a6e1a53947cdc1faaed3e7b235bf1b8322b8f20883",
+  "front.csv.gz": "5476d938eb3ce3687bb800f6f86dca994a8d6addcf21c15b3dfac7b02f2aa6ff",
+  "gate.csv.gz": "c20bb54c4c6403dc8bc06847d6c79b7df3861db3c110a76da1927fb39e289198",
+  "rank.csv.gz": "dfaa25185bd16e8db091159a033ccb4e1f964d1f7cee110219a81a9dc197171d",
+  "zero_shot.csv.gz": "dc8eb3ba749a1e9878c6876c88f7289b37922c09a1f69991a99fa4805f946bff"
+ },
+ "status": "completed"
+}

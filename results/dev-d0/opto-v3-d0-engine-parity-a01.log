@@ -1,0 +1,64 @@
+[{"stream_name":"stdout","time":7.029019014,"data":"{\n"}
+,{"stream_name":"stdout","time":7.029080112,"data":" \"python\": \"3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]\",\n"}
+,{"stream_name":"stdout","time":7.029085942,"data":" \"numpy\": \"2.1.3\",\n"}
+,{"stream_name":"stdout","time":7.02908933,"data":" \"scipy\": \"1.16.3\",\n"}
+,{"stream_name":"stdout","time":7.029092447,"data":" \"numba\": \"0.61.2\",\n"}
+,{"stream_name":"stdout","time":7.029095707,"data":" \"sklearn\": \"1.6.1\",\n"}
+,{"stream_name":"stdout","time":7.029098828,"data":" \"pandas\": \"2.3.3\",\n"}
+,{"stream_name":"stdout","time":7.029101994,"data":" \"platform\": \"Linux-6.18.55+-x86_64-with-glibc2.39\",\n"}
+,{"stream_name":"stdout","time":7.02910531,"data":" \"cpu_count\": 4,\n"}
+,{"stream_name":"stdout","time":7.029108729,"data":" \"docker_image\": \"gcr.io/kaggle-images/python@sha256:0717e81990be591f8c5f98f033d29ab23e9ffde057e5b3a6bd4371f93969e962\"\n"}
+,{"stream_name":"stdout","time":7.029112287,"data":"}\n"}
+,{"stream_name":"stdout","time":52.076333323,"data":"V2 exports found: ['/kaggle/input/notebooks/mrimperium/optogenetics-v2-cohort-000-assigned-a01-01a1422f/optogenetics_v2_cohort_000_assigned_a01/train/generation/exports/cohort-000/train/histories.csv'] ['/kaggle/input/notebooks/mrimperium/optogenetics-v2-cohort-000-assigned-a01-01a1422f/optogenetics_v2_cohort_000_assigned_a01/train/generation/exports/cohort-000/train/assigned.csv']\n"}
+,{"stream_name":"stdout","time":52.475482688,"data":"histories columns: ['cohort_id', 'regime_id', 'history_id', 'split', 'E_decision', 'I_decision', 'eligible_active', 'log_rms', 'log_total_power', 'relative_5_15Hz_power', 'relative_15_30Hz_power', 'spectral_centroid', 'lag_20ms_autocorrelation', 'prefix_state_sha256', 'prefix_file', 'cohort_namespace', 'regime_index', 'history_index', 'prefix_divergence_step']\n"}
+,{"stream_name":"stdout","time":52.475522894,"data":"assigned columns: ['cohort_id', 'regime_id', 'history_id', 'split', 'E_decision', 'I_decision', 'eligible_active', 'log_rms', 'log_total_power', 'relative_5_15Hz_power', 'relative_15_30Hz_power', 'spectral_centroid', 'lag_20ms_autocorrelation', 'prefix_state_sha256', 'prefix_file', 'cohort_namespace', 'regime_index', 'history_index', 'prefix_divergence_step', 'assigned_treatment', 'assignment_probability', 'assigned_lower', 'assigned_upper', 'assigned_outcome_seconds', 'assigned_branch_failed', 'assigned_outcome_censored', 'assigned_dose', 'assigned_future_bank', 'assigned_future_index', 'future_innovations_sha256']\n"}
+,{"stream_name":"stdout","time":63.370452125,"data":"{\n"}
+,{"stream_name":"stdout","time":63.370487408,"data":" \"status\": \"executed\",\n"}
+,{"stream_name":"stdout","time":63.370495314,"data":" \"histories_compared\": 192,\n"}
+,{"stream_name":"stdout","time":63.370499976,"data":" \"eligible_compared\": 89,\n"}
+,{"stream_name":"stdout","time":63.3705038,"data":" \"max_abs_difference\": {\n"}
+,{"stream_name":"stdout","time":63.37050888,"data":"  \"E\": 1.1102230246251565e-16,\n"}
+,{"stream_name":"stdout","time":63.370514775,"data":"  \"I\": 2.220446049250313e-16,\n"}
+,{"stream_name":"stdout","time":63.370520587,"data":"  \"log_rms\": 8.881784197001252e-16,\n"}
+,{"stream_name":"stdout","time":63.370526072,"data":"  \"log_total_power\": 1.7763568394002505e-15,\n"}
+,{"stream_name":"stdout","time":63.370531604,"data":"  \"relative_5_15Hz_power\": 9.71445146547012e-17,\n"}
+,{"stream_name":"stdout","time":63.370537257,"data":"  \"relative_15_30Hz_power\": 1.1102230246251565e-16,\n"}
+,{"stream_name":"stdout","time":63.370542712,"data":"  \"spectral_centroid\": 7.105427357601002e-15,\n"}
+,{"stream_name":"stdout","time":63.370548483,"data":"  \"lag_20ms_autocorrelation\": 9.71445146547012e-17,\n"}
+,{"stream_name":"stdout","time":63.370568842,"data":"  \"assignment\": 0.0,\n"}
+,{"stream_name":"stdout","time":63.370574046,"data":"  \"assigned_outcome\": 2.220446049250313e-16\n"}
+,{"stream_name":"stdout","time":63.37057819,"data":" },\n"}
+,{"stream_name":"stdout","time":63.370581257,"data":" \"assigned_outcome_exact_matches\": 88,\n"}
+,{"stream_name":"stdout","time":63.370584629,"data":" \"source_csv\": \"/kaggle/input/notebooks/mrimperium/optogenetics-v2-cohort-000-assigned-a01-01a1422f/optogenetics_v2_cohort_000_assigned_a01/train/generation/exports/cohort-000/train/histories.csv\"\n"}
+,{"stream_name":"stdout","time":63.370591996,"data":"}\n"}
+,{"stream_name":"stdout","time":75.820191832,"data":"{\n"}
+,{"stream_name":"stdout","time":75.820228783,"data":" \"branches\": 34,\n"}
+,{"stream_name":"stdout","time":75.820235437,"data":" \"duration_exact\": 34,\n"}
+,{"stream_name":"stdout","time":75.820240677,"data":" \"duration_within_1ms\": 34,\n"}
+,{"stream_name":"stdout","time":75.820245358,"data":" \"duration_max_absdiff\": 0.0,\n"}
+,{"stream_name":"stdout","time":75.82025015,"data":" \"dose_max_absdiff\": 0.007744052278880753,\n"}
+,{"stream_name":"stdout","time":75.820254964,"data":" \"prefix_state_max_absdiff\": 0.0,\n"}
+,{"stream_name":"stdout","time":75.82025964,"data":" \"prefix_lfp_max_absdiff\": 2.4987734104087167e-11,\n"}
+,{"stream_name":"stdout","time":75.82026434,"data":" \"seconds\": 12.449593782424927\n"}
+,{"stream_name":"stdout","time":75.82026881,"data":"}\n"}
+,{"stream_name":"stdout","time":98.339584141,"data":"{\n"}
+,{"stream_name":"stdout","time":98.339626743,"data":" \"regimes\": 64,\n"}
+,{"stream_name":"stdout","time":98.339634286,"data":" \"histories\": 256,\n"}
+,{"stream_name":"stdout","time":98.339640842,"data":" \"eligible\": 110,\n"}
+,{"stream_name":"stdout","time":98.339646341,"data":" \"pairs\": 1760,\n"}
+,{"stream_name":"stdout","time":98.339651829,"data":" \"seconds\": 22.5183846950531,\n"}
+,{"stream_name":"stdout","time":98.339657473,"data":" \"pairs_per_second_4proc\": 78.15835921777469,\n"}
+,{"stream_name":"stdout","time":98.339663642,"data":" \"sanity_never_always\": [\n"}
+,{"stream_name":"stdout","time":98.339669378,"data":"  8.051065340164033,\n"}
+,{"stream_name":"stdout","time":98.33967472,"data":"  7.600439772297713,\n"}
+,{"stream_name":"stdout","time":98.339680233,"data":"  1.2900155315190205\n"}
+,{"stream_name":"stdout","time":98.339685613,"data":" ]\n"}
+,{"stream_name":"stdout","time":98.339690689,"data":"}\n"}
+,{"stream_name":"stdout","time":98.340015156,"data":"D0 COMPLETE\n"}
+,{"stream_name":"stderr","time":102.325853375,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":102.325893751,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":102.670322395,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":102.670353464,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":103.648997581,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":105.013516391,"data":"[NbConvertApp] Writing 468337 bytes to __results__.html\n"}
+]

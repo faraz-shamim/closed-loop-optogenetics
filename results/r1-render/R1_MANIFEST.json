@@ -1,0 +1,39 @@
+{
+ "kernel": "opto-v3-r1-render-a01",
+ "main_sha256": "a3c2dc71f4aee764fa381f8960ffae749bfc0a04d2414b15df5c0cc3ca24ef32",
+ "ledger_kernel": "opto-v3-a1-analysis-a01",
+ "ledger_main_sha256": "f4291fd75338e9e01ce596c9f42d6de2d6fffb95eef25a6ab19588aaf75ebb1e",
+ "latex": "written",
+ "claims_checked": 118,
+ "claims_failed": 0,
+ "pages": {
+  "manuscript": 13,
+  "supplement": 8
+ },
+ "files": {
+  "CLAIMS_CHECK.csv": "83fafc3dfcd153c5dbe3666c987c2e6619074a8c860f6a0af9cbc2e1f50b7297",
+  "fig1_primary_family.pdf": "6bf450c112678218b72eba233d707c19ce5ece530b4817e70968039ee416507a",
+  "fig1_primary_family.png": "c9c045945ee695b21f0c1aa8ea5a0afae60efd6fe433dfa9c656b0ec99b5c6a9",
+  "fig1_primary_family_source.csv": "5fff3321501348ee938e238b2c836c92bf11a04e40517302656abd752cc17a55",
+  "fig2_dose_frontiers.pdf": "8187ae348b0cbd92513bb4fdff26152ddceefb5da7e4db095e1d8b8e252d1c1f",
+  "fig2_dose_frontiers.png": "d42fee10d6aa89252bfeefc1e8b008a0c9f1a9f8ac8fc6c41efd54cd47c9ec42",
+  "fig2_dose_frontiers_source.csv": "2481bbc4ad2491d6d8c395b72994b85d681baab373ed7d270ff9d21c1a48aa60",
+  "fig3_learning_curves.pdf": "9002cb45a7c066c0352b0128037a60c8f32592296a5f2cfac1b65d1f5a97fb4f",
+  "fig3_learning_curves.png": "dac33e3a95dd7387077e294376d4b76837bf61a47f2b0b58693498b05030818e",
+  "fig3_learning_curves_source.csv": "969b05cdb0b2f760f829c5c41e3e7b0a2e4de44b0129787bc260f7574b847af3",
+  "fig4_gates_under_shift.pdf": "1cadba5b1caa56948c2ef2c87c7f4031ebf3c2a8383a860e22a61f85c71b22cd",
+  "fig4_gates_under_shift.png": "f97aa4ab93cd3c4cb5164d3bdb99118ce1b5d5ddc4808b34a91cdee2accde758",
+  "fig4_gates_under_shift_source.csv": "8cf2c5f23d9ccbb486598bbfbd8aafbc0fcc913e1bbeb3d729f38b929ba98e34",
+  "fig5_cross_model.pdf": "82dee7f5fb0859344cf9425ea69957892563a1afeca74994ba8b5c2ce8ff0330",
+  "fig5_cross_model.png": "9829ec0f8c9d0d4cc6c4319e99d679f63dbbb588ab1b20a8bfae0a887d696e87",
+  "fig5_cross_model_source.csv": "9d574020d6e8a6a4ee751cc16cccd9fd85e8a60ba3e5ebbc86e07b6ad28b2434",
+  "manuscript.md": "7854f534f3349639a060f6b0ac507d4b65f03aa65126d50c9e05f78854c212af",
+  "manuscript.pdf": "5bf8818e01e1bce0a3cd98b12c0168fd52322ed1b4edeb9f1a9ae2da9ab16b1d",
+  "manuscript.tex": "a5698208ef490e56624c3d60d22eb19390cd431d7dd5d1269f409bf91d7d96b2",
+  "manuscript_extracted.txt": "fc8aaa356cbdee66a90bffc1802f71ff9252c86e676dfc5a0e5fc977d6b1795a",
+  "supplement.md": "5d5dce8155629e12eb1e31c8793568c0d674a2caa2c16879c33e030bce964b6c",
+  "supplement.pdf": "7d9af79080f8ccffc2f5a5799fa13ea16367de775340115d2e3b5cf744ae52ad",
+  "supplement.tex": "1467135df28813e131a2b824364faf2e714c061efe1d88adb869b82b60bdacaa",
+  "supplement_extracted.txt": "bbd69ea8831807c3e9bfb0dcf5e05d48b043fb29a9340b84659324022b6d338c"
+ }
+}

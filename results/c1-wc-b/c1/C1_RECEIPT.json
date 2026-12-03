@@ -1,0 +1,85 @@
+{
+ "kernel": "opto-v3-c1-wc-b-a01",
+ "package_sha256": "edbd90f1c53aa928c0f38e4b75673948c27e109ec1a6777f52a4b4a5c235d583",
+ "main_sha256": "c3daaa4640c883a797177a770b324fe8ccdd546f07053c56b362f50c1f0109d6",
+ "stage": "confirmatory",
+ "protocol": "OPTO-V3-EXT-20261116",
+ "seed": 261116,
+ "seed_stage": 100,
+ "cohorts": [
+  4,
+  5,
+  6,
+  7
+ ],
+ "with_shift": true,
+ "design": {
+  "train": 1024,
+  "cal": 256,
+  "test": 256,
+  "histories_per_regime": 4,
+  "P": 32,
+  "C": 32,
+  "shift_test_regimes": 128,
+  "shift_futures": 16,
+  "shifts": {
+   "noise005": {
+    "noise_sd": 0.05
+   },
+   "delay010": {
+    "delay_steps": 10
+   },
+   "delay025": {
+    "delay_steps": 25
+   },
+   "missing010": {
+    "missing_p": 0.1
+   },
+   "sgain075": {
+    "sensor_gain": 0.75
+   },
+   "sgain125": {
+    "sensor_gain": 1.25
+   },
+   "again075": {
+    "actuator_gain": 0.75
+   },
+   "dP+02": {
+    "param": {
+     "dP": 0.2
+    }
+   },
+   "tau110": {
+    "param": {
+     "tau_scale": 1.1
+    }
+   }
+  }
+ },
+ "env": {
+  "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "numpy": "2.1.3",
+  "scipy": "1.16.3",
+  "numba": "0.61.2",
+  "sklearn": "1.6.1",
+  "pandas": "2.3.3",
+  "docker_image": "gcr.io/kaggle-images/python@sha256:0717e81990be591f8c5f98f033d29ab23e9ffde057e5b3a6bd4371f93969e962"
+ },
+ "completed_cohorts": [
+  4,
+  5,
+  6,
+  7
+ ],
+ "elapsed_s": 3875.526463508606,
+ "outputs": {
+  "cal.csv.gz": "20f468b5171d618afc19b4b7c8cc69c2e2b4a26a319da5e767ec7e51d2682b16",
+  "cohort_counts.csv": "27cc410720e2cfa085cf6e465087c5f45799fb23073c312f3bbf49d553553799",
+  "fit.csv.gz": "ba04a114b74230199f9824b9e4e42f69df34732341dc1e42e0a75ab13f85ee57",
+  "front.csv.gz": "a87affdfab709cfa4382ed0f3064daa4b6891978b593b92b4b23ecdfedf9a130",
+  "gate.csv.gz": "340910d0689984025545d722806f78ad71c5dfff0638f5dc043d5deff8004db5",
+  "rank.csv.gz": "8ee6e9de1ee1e332249d5520b660b648b7ac560ad2f9701235951b39627cf99c",
+  "test_history_level.csv.gz": "bf4107ff5b08f6fdeb211b12df2015a394cf06fcc34780cc8a06a634116f3786"
+ },
+ "status": "completed"
+}

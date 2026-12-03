@@ -1,0 +1,33 @@
+{
+ "rule": "pass iff, on 100 fresh regimes x 2 histories x 4 paired futures, regime-clustered mean differences (sub2 minus sub8) of untreated duration, treated duration and benefit each have |mean| < 0.05 s-eq and eligibility agreement >= 0.95; fixed before any confirmatory Epileptor outcome",
+ "stage": 201,
+ "d_y0": {
+  "n": 80,
+  "mean": 0.016173437500000016,
+  "se": 0.01993918953072957,
+  "lo": -0.023514526493259028,
+  "hi": 0.055861401493259064,
+  "p_t": 0.4197234177712035,
+  "level": 0.95
+ },
+ "d_y1": {
+  "n": 80,
+  "mean": 0.01701718750000001,
+  "se": 0.025243591815116057,
+  "lo": -0.03322892513536129,
+  "hi": 0.0672633001353613,
+  "p_t": 0.502203403229939,
+  "level": 0.95
+ },
+ "d_tau": {
+  "n": 80,
+  "mean": -0.0008437499999999945,
+  "se": 0.013394400911252465,
+  "lo": -0.027504638109709083,
+  "hi": 0.025817138109709096,
+  "p_t": 0.9499313977348534,
+  "level": 0.95
+ },
+ "eligibility_agreement": 0.97,
+ "passed": true
+}

@@ -1,0 +1,29 @@
+{
+ "kernel": "opto-v3-f1-figures-a01",
+ "main_sha256": "79f6eb62b0622dc035446906b02958cae68a332e4bb8ffef8e8f2462fd1ed606",
+ "a1_dir": "/kaggle/input/notebooks/farazsha/opto-v3-a1-analysis-a01/a1",
+ "figures": {
+  "fig1_primary_family": 5,
+  "fig2_dose_frontiers": 1515,
+  "fig3_learning_curves": 54,
+  "fig4_gates_under_shift": 65,
+  "fig5_cross_model": 18
+ },
+ "files": {
+  "fig1_primary_family.pdf": "6bf450c112678218b72eba233d707c19ce5ece530b4817e70968039ee416507a",
+  "fig1_primary_family.png": "c9c045945ee695b21f0c1aa8ea5a0afae60efd6fe433dfa9c656b0ec99b5c6a9",
+  "fig1_primary_family_source.csv": "5fff3321501348ee938e238b2c836c92bf11a04e40517302656abd752cc17a55",
+  "fig2_dose_frontiers.pdf": "8187ae348b0cbd92513bb4fdff26152ddceefb5da7e4db095e1d8b8e252d1c1f",
+  "fig2_dose_frontiers.png": "d42fee10d6aa89252bfeefc1e8b008a0c9f1a9f8ac8fc6c41efd54cd47c9ec42",
+  "fig2_dose_frontiers_source.csv": "2481bbc4ad2491d6d8c395b72994b85d681baab373ed7d270ff9d21c1a48aa60",
+  "fig3_learning_curves.pdf": "9002cb45a7c066c0352b0128037a60c8f32592296a5f2cfac1b65d1f5a97fb4f",
+  "fig3_learning_curves.png": "dac33e3a95dd7387077e294376d4b76837bf61a47f2b0b58693498b05030818e",
+  "fig3_learning_curves_source.csv": "969b05cdb0b2f760f829c5c41e3e7b0a2e4de44b0129787bc260f7574b847af3",
+  "fig4_gates_under_shift.pdf": "1cadba5b1caa56948c2ef2c87c7f4031ebf3c2a8383a860e22a61f85c71b22cd",
+  "fig4_gates_under_shift.png": "f97aa4ab93cd3c4cb5164d3bdb99118ce1b5d5ddc4808b34a91cdee2accde758",
+  "fig4_gates_under_shift_source.csv": "8cf2c5f23d9ccbb486598bbfbd8aafbc0fcc913e1bbeb3d729f38b929ba98e34",
+  "fig5_cross_model.pdf": "82dee7f5fb0859344cf9425ea69957892563a1afeca74994ba8b5c2ce8ff0330",
+  "fig5_cross_model.png": "9829ec0f8c9d0d4cc6c4319e99d679f63dbbb588ab1b20a8bfae0a887d696e87",
+  "fig5_cross_model_source.csv": "9d574020d6e8a6a4ee751cc16cccd9fd85e8a60ba3e5ebbc86e07b6ad28b2434"
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "kernel": "opto-v3-d0-engine-parity-a01",
+ "package_sha256": "6d6c04860cdd22865bd313668fdfd85e4b47bb19080a559b5a731a00eef6a12a",
+ "main_sha256": "a551680176818a7378df9433419f64188ca9a43fbb42b0fc318753c64e98d7b5",
+ "stage": "development",
+ "env": {
+  "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "numpy": "2.1.3",
+  "scipy": "1.16.3",
+  "numba": "0.61.2",
+  "sklearn": "1.6.1",
+  "pandas": "2.3.3",
+  "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+  "cpu_count": 4,
+  "docker_image": "gcr.io/kaggle-images/python@sha256:0717e81990be591f8c5f98f033d29ab23e9ffde057e5b3a6bd4371f93969e962"
+ },
+ "v2_parity": {
+  "status": "executed",
+  "histories_compared": 192,
+  "eligible_compared": 89,
+  "max_abs_difference": {
+   "E": 1.1102230246251565e-16,
+   "I": 2.220446049250313e-16,
+   "log_rms": 8.881784197001252e-16,
+   "log_total_power": 1.7763568394002505e-15,
+   "relative_5_15Hz_power": 9.71445146547012e-17,
+   "relative_15_30Hz_power": 1.1102230246251565e-16,
+   "spectral_centroid": 7.105427357601002e-15,
+   "lag_20ms_autocorrelation": 9.71445146547012e-17,
+   "assignment": 0.0,
+   "assigned_outcome": 2.220446049250313e-16
+  },
+  "assigned_outcome_exact_matches": 88,
+  "source_csv": "/kaggle/input/notebooks/mrimperium/optogenetics-v2-cohort-000-assigned-a01-01a1422f/optogenetics_v2_cohort_000_assigned_a01/train/generation/exports/cohort-000/train/histories.csv"
+ },
+ "independent_reference": {
+  "branches": 34,
+  "duration_exact": 34,
+  "duration_within_1ms": 34,
+  "duration_max_absdiff": 0.0,
+  "dose_max_absdiff": 0.007744052278880753,
+  "prefix_state_max_absdiff": 0.0,
+  "prefix_lfp_max_absdiff": 2.4987734104087167e-11,
+  "seconds": 12.449593782424927
+ },
+ "throughput": {
+  "regimes": 64,
+  "histories": 256,
+  "eligible": 110,
+  "pairs": 1760,
+  "seconds": 22.5183846950531,
+  "pairs_per_second_4proc": 78.15835921777469,
+  "sanity_never_always": [
+   8.051065340164033,
+   7.600439772297713,
+   1.2900155315190205
+  ]
+ }
+}

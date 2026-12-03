@@ -1,0 +1,21 @@
+[{"stream_name":"stdout","time":6584.495472867,"data":"generated [0, 1, 2, 3] t=6578s\n"}
+,{"stream_name":"stdout","time":12974.444811342,"data":"generated [4, 5, 6, 7] t=12968s\n"}
+,{"stream_name":"stdout","time":13010.233672041,"data":"                            name  n      mean        se        lo        hi           p_t  level\n"}
+,{"stream_name":"stdout","time":13010.233712757,"data":"0          tben_minus_prog.count  8 -0.146690  0.024660 -0.205001 -0.088378  5.709133e-04   0.95\n"}
+,{"stream_name":"stdout","time":13010.233717845,"data":"1        tben_minus_random.count  8 -0.106676  0.012938 -0.137270 -0.076081  7.514850e-05   0.95\n"}
+,{"stream_name":"stdout","time":13010.233721949,"data":"2        prog_minus_random.count  8  0.040014  0.015747  0.002779  0.077249  3.860286e-02   0.95\n"}
+,{"stream_name":"stdout","time":13010.233725799,"data":"3  oracle_tau_minus_random.count  8 -0.352893  0.010718 -0.378236 -0.327549  6.169913e-09   0.95\n"}
+,{"stream_name":"stdout","time":13010.23372952,"data":"4           tben_minus_prog.dose  8 -0.271163  0.014489 -0.305425 -0.236901  3.088727e-07   0.95\n"}
+,{"stream_name":"stdout","time":13010.233733364,"data":"5         tben_minus_random.dose  8 -0.116052  0.009520 -0.138563 -0.093541  5.719964e-06   0.95\n"}
+,{"stream_name":"stdout","time":13010.233737155,"data":"6         prog_minus_random.dose  8  0.155111  0.013669  0.122788  0.187433  9.245308e-06   0.95\n"}
+,{"stream_name":"stdout","time":13010.233740911,"data":"7   oracle_tau_minus_random.dose  8 -0.351798  0.011093 -0.378030 -0.325567  8.013005e-09   0.95\n"}
+,{"stream_name":"stdout","time":13010.233744722,"data":"8         ate_never_minus_always  8  0.845315  0.023564  0.789594  0.901036  3.397129e-09   0.95\n"}
+,{"stream_name":"stdout","time":13010.233748591,"data":"9                     never_mean  8  8.526869  0.063936  8.375684  8.678055  3.515206e-13   0.95\n"}
+,{"stream_name":"stdout","time":13010.234161872,"data":"C4 COMPLETE\n"}
+,{"stream_name":"stderr","time":13015.882531421,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":13015.882576891,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":13016.436323026,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":13016.436362547,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":13017.998139844,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":13019.655700027,"data":"[NbConvertApp] Writing 490454 bytes to __results__.html\n"}
+]

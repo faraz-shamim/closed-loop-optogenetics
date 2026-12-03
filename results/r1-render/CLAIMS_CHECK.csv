@@ -1,0 +1,119 @@
+claim,printed,ledger_key,ledger_value,recomputed,pass
+P1 mean,-0.055,P1.mean,-0.05478252061480453,-0.055,True
+P1 lo,-0.097,P1.lo,-0.09716744422710925,-0.097,True
+P1 hi,-0.012,P1.hi,-0.012397597002499802,-0.012,True
+P1 Holm p,0.0031,P1.p_holm,0.003055058316782148,0.0031,True
+P2 mean,-0.127,P2.mean,-0.12691054298140664,-0.127,True
+P2 lo,-0.165,P2.lo,-0.16520180546379612,-0.165,True
+P2 hi,-0.089,P2.hi,-0.08861928049901716,-0.089,True
+P3 mean,-0.123,P3.mean,-0.12309235417269049,-0.123,True
+P3 lo,-0.15,P3.lo,-0.15034661767345855,-0.15,True
+P3 hi,-0.096,P3.hi,-0.09583809067192241,-0.096,True
+P4 mean,0.023,P4.mean,0.02288433618910557,0.023,True
+P4 lo,0.021,P4.lo,0.02067317407547161,0.021,True
+P4 hi,0.025,P4.hi,0.02509549830273953,0.025,True
+P5 mean,0.152,P5.mean,0.15223137785554258,0.152,True
+P5 lo,0.019,P5.lo,0.018643680338215896,0.019,True
+P5 hi,0.286,P5.hi,0.28581907537286927,0.286,True
+P5 Holm p,0.0041,P5.p_holm,0.004118103190368319,0.0041,True
+P5 sign-flip p,0.0082,P5.p_signflip,0.00816995915020425,0.0082,True
+WC train eligible,36749.0,wc.counts.train_elig.sum,36749.0,36749.0,True
+WC cal eligible,9274.0,wc.counts.cal_elig.sum,9274.0,9274.0,True
+WC test eligible,9066.0,wc.counts.test_elig.sum,9066.0,9066.0,True
+Epi train eligible,26914.0,epi.counts.train_elig.sum,26914.0,26914.0,True
+Epi test eligible,6753.0,epi.counts.test_elig.sum,6753.0,6753.0,True
+WC never,8.109,wc.test.population.never_mean,8.10883877512936,8.109,True
+WC always,7.574,wc.test.population.always_mean,7.574260966486932,7.574,True
+WC ATE,0.535,wc.test.population.ate_mean,0.5345778086424277,0.535,True
+WC ATE lo,0.503,wc.test.population.ate_lo,0.50265889659856,0.503,True
+WC ATE hi,0.566,wc.test.population.ate_hi,0.5664967206862953,0.566,True
+Epi A ATE,0.074,epi.test.population.ate_mean,0.07372259551706195,0.074,True
+Epi B ATE,0.576,epib.test.population.ate_mean,0.5762748409789877,0.576,True
+tben vs random n256,0.023,wc.test.tben_minus_random.count.gbm.n256.mean,-0.022775502933022596,0.023,True
+tben vs random n256 lo,0.0,wc.test.tben_minus_random.count.gbm.n256.hi,-0.0004629699696312578,0.0,True
+tben vs random n256 hi,0.045,wc.test.tben_minus_random.count.gbm.n256.lo,-0.045088035896413935,0.045,True
+prog vs random n256,0.032,wc.test.prog_minus_random.count.gbm.n256.mean,0.032007017681781935,0.032,True
+prog vs random n256 lo,0.006,wc.test.prog_minus_random.count.gbm.n256.lo,0.005995584762498559,0.006,True
+prog vs random n256 hi,0.058,wc.test.prog_minus_random.count.gbm.n256.hi,0.05801845060106531,0.058,True
+tben vs random n1024,0.076,wc.test.tben_minus_random.count.gbm.n1024.mean,-0.07599849096679608,0.076,True
+prog vs random n1024,0.047,wc.test.prog_minus_random.count.gbm.n1024.mean,0.04709386320589441,0.047,True
+prog vs random dose n256,0.095,wc.test.prog_minus_random.dose.gbm.n256.mean,0.09539857441967911,0.095,True
+prog vs random dose n1024,0.114,wc.test.prog_minus_random.dose.gbm.n1024.mean,0.11439789848336801,0.114,True
+frontier gap n256,0.078,wc.frontier_mean_gap_dose_axis.gbm.n256.mean,-0.07818253326283969,0.078,True
+frontier gap n256 lo,0.063,wc.frontier_mean_gap_dose_axis.gbm.n256.hi,-0.06284044639674975,0.063,True
+frontier gap n256 hi,0.094,wc.frontier_mean_gap_dose_axis.gbm.n256.lo,-0.09352462012892963,0.094,True
+frontier gap n1024,0.118,wc.frontier_mean_gap_dose_axis.gbm.n1024.mean,-0.11768733039359536,0.118,True
+frontier gap n1024 lo,0.101,wc.frontier_mean_gap_dose_axis.gbm.n1024.hi,-0.10052956239817105,0.101,True
+frontier gap n1024 hi,0.135,wc.frontier_mean_gap_dose_axis.gbm.n1024.lo,-0.13484509838901965,0.135,True
+oracle ceiling WC,0.246,wc.test.oracle_tau_minus_random.count.gbm.n256.mean,-0.24599215868110735,0.246,True
+oracle ceiling WC lo,0.234,wc.test.oracle_tau_minus_random.count.gbm.n256.hi,-0.23443370474550937,0.234,True
+oracle ceiling WC hi,0.258,wc.test.oracle_tau_minus_random.count.gbm.n256.lo,-0.2575506126167053,0.258,True
+oracle prognosis WC,0.165,wc.test.oracle_prog_minus_random.count.gbm.n256.mean,0.16481437123594925,0.165,True
+label-matched prognosis,0.065,wc.test.tben_minus_prog2x.count.gbm.n256.mean,-0.06505035504412385,0.065,True
+permuted control,0.012,wc.test.perm_minus_random.count.gbm.n256.mean,0.012422262631108748,0.012,True
+permuted control lo,-0.01,wc.test.perm_minus_random.count.gbm.n256.lo,-0.0097736898217629,-0.01,True
+permuted control hi,0.035,wc.test.perm_minus_random.count.gbm.n256.hi,0.0346182150839804,0.035,True
+V2 spec replication,-0.063,wc.test.v2spec_sben_minus_rfprog.count.ridge.n256.mean,-0.06320466793318222,-0.063,True
+V2 spec replication lo,-0.094,wc.test.v2spec_sben_minus_rfprog.count.ridge.n256.lo,-0.09369491582770047,-0.094,True
+V2 spec replication hi,-0.033,wc.test.v2spec_sben_minus_rfprog.count.ridge.n256.hi,-0.03271442003866397,-0.033,True
+n64 tben-prog,0.029,wc.test.tben_minus_prog.count.gbm.n64.mean,0.02896267400515464,0.029,True
+n64 tben-prog lo,-0.006,wc.test.tben_minus_prog.count.gbm.n64.lo,-0.006212426832211716,-0.006,True
+n64 tben-prog hi,0.064,wc.test.tben_minus_prog.count.gbm.n64.hi,0.064137774842521,0.064,True
+cal slope n256,0.07,wc.calibration.gbm.n256.cal_slope_mean,0.07419584649496842,0.07,True
+cal slope n1024,0.18,wc.calibration.gbm.n1024.cal_slope_mean,0.1765176534983228,0.18,True
+Epi A ceiling,0.022,epi.test.oracle_tau_minus_random.count.gbm.n256.mean,-0.02222182160305164,0.022,True
+Epi A tben vs random,0.002,epi.test.tben_minus_random.count.gbm.n256.mean,-0.00211793230121445,0.002,True
+Epi A prog vs random,0.025,epi.test.prog_minus_random.count.gbm.n256.mean,-0.02500226849032002,0.025,True
+Epi A dose tben-prog,-0.006,epi.test.tben_minus_prog.dose.gbm.n256.mean,-0.006401351187432569,-0.006,True
+Epi A dose tben-prog lo,-0.009,epi.test.tben_minus_prog.dose.gbm.n256.lo,-0.009283708217264288,-0.009,True
+Epi A dose tben-prog hi,-0.004,epi.test.tben_minus_prog.dose.gbm.n256.hi,-0.0035189941576008505,-0.004,True
+Epi B tben-prog n256,-0.319,epib.test.tben_minus_prog.count.gbm.n256.mean,-0.31851510454197357,-0.319,True
+Epi B tben-prog n256 lo,-0.349,epib.test.tben_minus_prog.count.gbm.n256.lo,-0.34948669732171095,-0.349,True
+Epi B tben-prog n256 hi,-0.288,epib.test.tben_minus_prog.count.gbm.n256.hi,-0.2875435117622362,-0.288,True
+Epi B tben-prog dose,-0.53,epib.test.tben_minus_prog.dose.gbm.n256.mean,-0.5301344817672999,-0.53,True
+Epi B tben-prog n1024,-0.378,epib.test.tben_minus_prog.count.gbm.n1024.mean,-0.37797932417349495,-0.378,True
+Epi B ceiling,0.33,epib.test.oracle_tau_minus_random.count.gbm.n256.mean,-0.33049262789821454,0.33,True
+Epi B S-learner gain,0.224,epib.gain.count.gbm.n256.sben.mean,0.223845059388742,0.224,True
+zero-shot B tben,0.02,epib.zero_shot.gain.count.gbm.n256.tben.mean,0.01960336727822846,0.02,True
+zero-shot B tben lo,-0.031,epib.zero_shot.gain.count.gbm.n256.tben.lo,-0.030747035088914975,-0.031,True
+zero-shot B tben hi,0.07,epib.zero_shot.gain.count.gbm.n256.tben.hi,0.0699537696453719,0.07,True
+C4 tben-prog count,-0.147,wc.refined.tben_minus_prog.count.mean,-0.1466896400612787,-0.147,True
+C4 tben-prog count lo,-0.205,wc.refined.tben_minus_prog.count.lo,-0.205000929187713,-0.205,True
+C4 tben-prog count hi,-0.088,wc.refined.tben_minus_prog.count.hi,-0.0883783509348443,-0.088,True
+C4 tben-prog dose,-0.271,wc.refined.tben_minus_prog.dose.mean,-0.2711628775338736,-0.271,True
+C4 tben-prog dose lo,-0.305,wc.refined.tben_minus_prog.dose.lo,-0.3054249422865447,-0.305,True
+C4 tben-prog dose hi,-0.237,wc.refined.tben_minus_prog.dose.hi,-0.2369008127812023,-0.237,True
+C4 ATE,0.845,wc.refined.ate_never_minus_always.mean,0.8453154481980222,0.845,True
+LTT certified slices,0.55,wc.gate.test.gbm.n256.ltt.ltt_certified_mean,0.55,0.55,True
+LTT cohorts with selection,8.0,wc.gate.test.gbm.n256.ltt.cohorts_with_selection,8.0,8.0,True
+LTT coverage pct,10.9,wc.gate.test.gbm.n256.ltt.coverage_mean,0.10896466937870142,10.9,True
+LTT net-harm cohorts,0.0,wc.gate.test.gbm.n256.ltt.cohorts_selected_set_net_harmful,0.0,0.0,True
+LTT violation upper,0.17,wc.gate.test.gbm.n256.ltt.violation_hi,0.1684334709830853,0.17,True
+always-never,-0.535,wc.gatecontrast.test.gbm.n256.always_minus_never.mean,-0.5345778086424277,-0.535,True
+point-never,-0.376,wc.gatecontrast.test.gbm.n256.point_minus_never.mean,-0.3762935012774562,-0.376,True
+boot-never,-0.129,wc.gatecontrast.test.gbm.n256.boot_q10_minus_never.mean,-0.12891176822548256,-0.129,True
+ltt-never,-0.082,wc.gatecontrast.test.gbm.n256.ltt_minus_never.mean,-0.08184890514085782,-0.082,True
+ltt-always,0.453,wc.gatecontrast.test.gbm.n256.ltt_minus_always.mean,0.4527289035015697,0.453,True
+ltt-always lo,0.411,wc.gatecontrast.test.gbm.n256.ltt_minus_always.lo,0.4108102756025378,0.411,True
+ltt-always hi,0.495,wc.gatecontrast.test.gbm.n256.ltt_minus_always.hi,0.4946475314006016,0.495,True
+Epi B ltt-always,0.122,epib.gatecontrast.test.gbm.n256.ltt_minus_always.mean,0.12179827497968332,0.122,True
+Epi B ltt-always lo,0.017,epib.gatecontrast.test.gbm.n256.ltt_minus_always.lo,0.01674498355892652,0.017,True
+Epi B ltt-always hi,0.227,epib.gatecontrast.test.gbm.n256.ltt_minus_always.hi,0.22685156640044013,0.227,True
+Epi B LTT coverage pct,60.0,epib.gate.test.gbm.n256.ltt.coverage_mean,0.6032883152668068,60.0,True
+delay10 ATE,-0.644,wc.delay010.population.ate_mean,-0.6443983876346177,-0.644,True
+delay25 ATE,-1.177,wc.delay025.population.ate_mean,-1.176973924023353,-1.177,True
+delay25 LTT net harm,8.0,wc.gate.delay025.gbm.n256.ltt.cohorts_selected_set_net_harmful,8.0,8.0,True
+delay25 LTT with selection,8.0,wc.gate.delay025.gbm.n256.ltt.cohorts_with_selection,8.0,8.0,True
+delay10 LTT net harm,8.0,wc.gate.delay010.gbm.n256.ltt.cohorts_selected_set_net_harmful,8.0,8.0,True
+delay25 point net harm,20.0,wc.gate.delay025.gbm.n256.point.cohorts_selected_set_net_harmful,20.0,20.0,True
+delay25 boot net harm,20.0,wc.gate.delay025.gbm.n256.boot_q10.cohorts_selected_set_net_harmful,20.0,20.0,True
+novelty delay25 pct,0.7,wc.gate.delay025.gbm.n256.ltt.ood_reject_frac_mean,0.007051118377545294,0.7,True
+novelty nominal pct,0.9,wc.gate.test.gbm.n256.ltt.ood_reject_frac_mean,0.008784049472988505,0.9,True
+novelty noise pct,100.0,wc.gate.noise005.gbm.n256.ltt.ood_reject_frac_mean,1.0,100.0,True
+novelty missing pct,30.0,wc.gate.missing010.gbm.n256.ltt.ood_reject_frac_mean,0.2991754503063401,30.0,True
+recert delay25 coverage,0.0,wc.gate.delay025.gbm.n256.ltt_recal.coverage_mean,0.0,0.0,True
+recert delay25 slices,0.0,wc.gate.delay025.gbm.n256.ltt_recal.recal_certified_mean,0.0,0.0,True
+sgain125 LTT harm,3.0,wc.gate.sgain125.gbm.n256.ltt.cohorts_selected_set_net_harmful,3.0,3.0,True
+sgain125 LTT selection,7.0,wc.gate.sgain125.gbm.n256.ltt.cohorts_with_selection,7.0,7.0,True
+sgain125 boot harm,9.0,wc.gate.sgain125.gbm.n256.boot_q10.cohorts_selected_set_net_harmful,9.0,9.0,True
+sgain125 boot selection,18.0,wc.gate.sgain125.gbm.n256.boot_q10.cohorts_with_selection,18.0,18.0,True

@@ -1,0 +1,28 @@
+model,contrast,mean,lo,hi,n,level,source,panel,kind,gain_mean
+WC 1 ms,oracle_tau_minus_random,-0.2459921586811073,-0.2575506126167053,-0.2344337047455093,20,0.95,T3_wc_contrasts.csv,a,,
+WC 1 ms,tben_minus_random,-0.0227755029330225,-0.0450880358964139,-0.0004629699696312,20,0.95,T3_wc_contrasts.csv,a,,
+WC 1 ms,prog_minus_random,0.0320070176817819,0.0059955847624985,0.0580184506010653,20,0.95,T3_wc_contrasts.csv,a,,
+"Epileptor
+A",oracle_tau_minus_random,-0.0222218216030516,-0.0231855710466441,-0.0212580721594591,12,0.95,T3_epi_contrasts.csv,a,,
+"Epileptor
+A",tben_minus_random,-0.0021179323012144,-0.0034424277437174,-0.0007934368587114,12,0.95,T3_epi_contrasts.csv,a,,
+"Epileptor
+A",prog_minus_random,-0.02500226849032,-0.0261678313351457,-0.0238367056454942,12,0.95,T3_epi_contrasts.csv,a,,
+"Epileptor
+B",oracle_tau_minus_random,-0.3304926278982145,-0.3380121105955652,-0.3229731452008638,12,0.95,T3_epib_contrasts.csv,a,,
+"Epileptor
+B",tben_minus_random,-0.1462364095794606,-0.171615625565239,-0.1208571935936823,12,0.95,T3_epib_contrasts.csv,a,,
+"Epileptor
+B",prog_minus_random,0.1722786949625128,0.1575006009728435,0.1870567889521822,12,0.95,T3_epib_contrasts.csv,a,,
+"WC 0.25 ms
+(C4)",oracle_tau_minus_random,-0.3528927312871626,-0.3782359656971648,-0.3275494968771604,8,0.95,T12_wc_refined_step_sensitivity.csv,a,,
+"WC 0.25 ms
+(C4)",tben_minus_random,-0.1066759204757492,-0.1372704098534117,-0.0760814310980868,8,0.95,T12_wc_refined_step_sensitivity.csv,a,,
+"WC 0.25 ms
+(C4)",prog_minus_random,0.0400137195855294,0.0027786594326798,0.0772487797383791,8,0.95,T12_wc_refined_step_sensitivity.csv,a,,
+Epileptor A,,,0.0212580721594591,0.0231855710466441,12,,T11_epi_zero_shot_transfer.csv,b,oracle_tau,0.0222218216030516
+Epileptor A,,,-0.0106060688643365,0.0069129416407559,12,,T11_epi_zero_shot_transfer.csv,b,tben,-0.0018465636117902
+Epileptor A,,,-0.0008842999356453,0.0131627172206618,12,,T11_epi_zero_shot_transfer.csv,b,prog,0.0061392086425082
+Epileptor B,,,0.3229731452008638,0.3380121105955652,12,,T11_epib_zero_shot_transfer.csv,b,oracle_tau,0.3304926278982145
+Epileptor B,,,-0.0307470350889149,0.0699537696453719,12,,T11_epib_zero_shot_transfer.csv,b,tben,0.0196033672782284
+Epileptor B,,,-0.0864576133155849,0.0118669498360001,12,,T11_epib_zero_shot_transfer.csv,b,prog,-0.0372953317397923

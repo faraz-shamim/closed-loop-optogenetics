@@ -1,0 +1,31 @@
+[{"stream_name":"stdout","time":8.723444046000001,"data":"input kernels: ['opto-v3-c1-wc-a-a01', 'opto-v3-c1-wc-b-a01', 'opto-v3-c1-wc-c-a01', 'opto-v3-c1-wc-d-a01', 'opto-v3-c1-wc-e-a01', 'opto-v3-c3-epi-ctla-a01', 'opto-v3-c3-epi-ctlb-a01', 'opto-v3-c4-wc-refined-a01']\n"}
+,{"stream_name":"stdout","time":12.94167713,"data":"wc rank rows 87780 cohorts 20\n"}
+,{"stream_name":"stdout","time":12.94186573,"data":"epi rank rows 4788 cohorts 12\n"}
+,{"stream_name":"stdout","time":12.942080931,"data":"epib rank rows 4788 cohorts 12\n"}
+,{"stream_name":"stdout","time":13.229298358,"data":"   id                                                                                contrast   n      mean        se        lo        hi           p_t  level  p_signflip        p_holm  reject_at_0.05_holm  ci_inside_pm_margin  ci_excludes_margin_favouring_first  interval_level\n"}
+,{"stream_name":"stdout","time":13.229333398,"data":"0  P1                          WC: T-benefit minus prognosis, GBM, n=256, count-matched q=0.5  20 -0.054783  0.014815 -0.097167 -0.012398  1.527529e-03   0.99    0.001030  3.055058e-03                 True                 True                               False            0.99\n"}
+,{"stream_name":"stdout","time":13.229338468,"data":"1  P2       WC: T-benefit minus prognosis, GBM, n=256, dose-matched at 50% of always-on input  20 -0.126911  0.013384 -0.165202 -0.088619  1.230808e-08   0.99    0.000005  3.692424e-08                 True                 True                               False            0.99\n"}
+,{"stream_name":"stdout","time":13.229342588,"data":"2  P3                         WC: T-benefit minus prognosis, GBM, n=1024, count-matched q=0.5  20 -0.123092  0.009526 -0.150347 -0.095838  7.355829e-11   0.99    0.000005  2.942331e-10                 True                 True                               False            0.99\n"}
+,{"stream_name":"stdout","time":13.229346659,"data":"3  P4                   Epileptor: T-benefit minus prognosis, GBM, n=256, count-matched q=0.5  12  0.022884  0.000712  0.020673  0.025095  3.145442e-12   0.99    0.000440  1.572721e-11                 True                 True                               False            0.99\n"}
+,{"stream_name":"stdout","time":13.229350279,"data":"4  P5  WC, 25 ms feedback delay: certified (LTT) gate minus never-enable duration, GBM, n=256  20  0.152231  0.046694  0.018644  0.285819  4.118103e-03   0.99    0.008170  4.118103e-03                 True                False                               False            0.99\n"}
+,{"stream_name":"stderr","time":138.600762046,"data":"/kaggle/working/src/opto_v3/evalpol.py:92: RuntimeWarning: Mean of empty slice.\n"}
+,{"stream_name":"stderr","time":138.600801316,"data":"  m = float(x.mean())\n"}
+,{"stream_name":"stderr","time":138.602428986,"data":"/usr/local/lib/python3.13/dist-packages/numpy/_core/_methods.py:147: RuntimeWarning: invalid value encountered in scalar divide\n"}
+,{"stream_name":"stderr","time":138.602464786,"data":"  ret = ret.dtype.type(ret / rcount)\n"}
+,{"stream_name":"stderr","time":171.597321456,"data":"/kaggle/working/src/opto_v3/evalpol.py:92: RuntimeWarning: Mean of empty slice.\n"}
+,{"stream_name":"stderr","time":171.597372396,"data":"  m = float(x.mean())\n"}
+,{"stream_name":"stderr","time":171.597379856,"data":"/usr/local/lib/python3.13/dist-packages/numpy/_core/_methods.py:147: RuntimeWarning: invalid value encountered in scalar divide\n"}
+,{"stream_name":"stderr","time":171.597385236,"data":"  ret = ret.dtype.type(ret / rcount)\n"}
+,{"stream_name":"stderr","time":172.597693821,"data":"/kaggle/working/src/opto_v3/evalpol.py:92: RuntimeWarning: Mean of empty slice.\n"}
+,{"stream_name":"stderr","time":172.597734071,"data":"  m = float(x.mean())\n"}
+,{"stream_name":"stderr","time":172.597740031,"data":"/usr/local/lib/python3.13/dist-packages/numpy/_core/_methods.py:147: RuntimeWarning: invalid value encountered in scalar divide\n"}
+,{"stream_name":"stderr","time":172.597766362,"data":"  ret = ret.dtype.type(ret / rcount)\n"}
+,{"stream_name":"stdout","time":179.08951435,"data":"ledger entries: 38962\n"}
+,{"stream_name":"stdout","time":179.089556451,"data":"A1 COMPLETE\n"}
+,{"stream_name":"stderr","time":181.694104881,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":181.69413301,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":182.137905512,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":182.137927462,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":184.242712404,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":185.516737401,"data":"[NbConvertApp] Writing 574185 bytes to __results__.html\n"}
+]

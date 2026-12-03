@@ -1,0 +1,132 @@
+claim,printed,ledger_key,scale,decimals,where
+P1 mean,-0.055,P1.mean,1,3,Abstract; 3.2; Table 1
+P1 lo,-0.097,P1.lo,1,3,3.2; Table 1
+P1 hi,-0.012,P1.hi,1,3,3.2; Table 1
+P1 Holm p,0.0031,P1.p_holm,1,4,Table 1
+P2 mean,-0.127,P2.mean,1,3,Abstract; 3.2; Table 1
+P2 lo,-0.165,P2.lo,1,3,Table 1
+P2 hi,-0.089,P2.hi,1,3,Table 1
+P3 mean,-0.123,P3.mean,1,3,Abstract; 3.2; Table 1
+P3 lo,-0.150,P3.lo,1,3,Table 1
+P3 hi,-0.096,P3.hi,1,3,Table 1
+P4 mean,0.023,P4.mean,1,3,Abstract; 3.2; Table 1
+P4 lo,0.021,P4.lo,1,3,Table 1
+P4 hi,0.025,P4.hi,1,3,Table 1
+P5 mean,0.152,P5.mean,1,3,Abstract; 3.2; Table 1
+P5 lo,0.019,P5.lo,1,3,Table 1
+P5 hi,0.286,P5.hi,1,3,Table 1
+P5 Holm p,0.0041,P5.p_holm,1,4,Table 1
+P5 sign-flip p,0.0082,P5.p_signflip,1,4,Table 1 note
+WC train eligible,36749,wc.counts.train_elig.sum,1,0,3.1
+WC cal eligible,9274,wc.counts.cal_elig.sum,1,0,3.1
+WC test eligible,9066,wc.counts.test_elig.sum,1,0,3.1
+Epi train eligible,26914,epi.counts.train_elig.sum,1,0,3.1
+Epi test eligible,6753,epi.counts.test_elig.sum,1,0,3.1
+WC never,8.109,wc.test.population.never_mean,1,3,3.1
+WC always,7.574,wc.test.population.always_mean,1,3,3.1
+WC ATE,0.535,wc.test.population.ate_mean,1,3,3.1
+WC ATE lo,0.503,wc.test.population.ate_lo,1,3,3.1
+WC ATE hi,0.566,wc.test.population.ate_hi,1,3,3.1
+Epi A ATE,0.074,epi.test.population.ate_mean,1,3,3.1
+Epi B ATE,0.576,epib.test.population.ate_mean,1,3,3.1
+tben vs random n256,0.023,wc.test.tben_minus_random.count.gbm.n256.mean,-1,3,3.3
+tben vs random n256 lo,0.000,wc.test.tben_minus_random.count.gbm.n256.hi,-1,3,3.3
+tben vs random n256 hi,0.045,wc.test.tben_minus_random.count.gbm.n256.lo,-1,3,3.3
+prog vs random n256,0.032,wc.test.prog_minus_random.count.gbm.n256.mean,1,3,3.3
+prog vs random n256 lo,0.006,wc.test.prog_minus_random.count.gbm.n256.lo,1,3,3.3
+prog vs random n256 hi,0.058,wc.test.prog_minus_random.count.gbm.n256.hi,1,3,3.3
+tben vs random n1024,0.076,wc.test.tben_minus_random.count.gbm.n1024.mean,-1,3,3.3
+prog vs random n1024,0.047,wc.test.prog_minus_random.count.gbm.n1024.mean,1,3,3.3
+prog vs random dose n256,0.095,wc.test.prog_minus_random.dose.gbm.n256.mean,1,3,3.3
+prog vs random dose n1024,0.114,wc.test.prog_minus_random.dose.gbm.n1024.mean,1,3,3.3
+frontier gap n256,0.078,wc.frontier_mean_gap_dose_axis.gbm.n256.mean,-1,3,3.3
+frontier gap n256 lo,0.063,wc.frontier_mean_gap_dose_axis.gbm.n256.hi,-1,3,3.3
+frontier gap n256 hi,0.094,wc.frontier_mean_gap_dose_axis.gbm.n256.lo,-1,3,3.3
+frontier gap n1024,0.118,wc.frontier_mean_gap_dose_axis.gbm.n1024.mean,-1,3,3.3
+frontier gap n1024 lo,0.101,wc.frontier_mean_gap_dose_axis.gbm.n1024.hi,-1,3,3.3
+frontier gap n1024 hi,0.135,wc.frontier_mean_gap_dose_axis.gbm.n1024.lo,-1,3,3.3
+oracle ceiling WC,0.246,wc.test.oracle_tau_minus_random.count.gbm.n256.mean,-1,3,3.3
+oracle ceiling WC lo,0.234,wc.test.oracle_tau_minus_random.count.gbm.n256.hi,-1,3,3.3
+oracle ceiling WC hi,0.258,wc.test.oracle_tau_minus_random.count.gbm.n256.lo,-1,3,3.3
+oracle prognosis WC,0.165,wc.test.oracle_prog_minus_random.count.gbm.n256.mean,1,3,3.3
+label-matched prognosis,0.065,wc.test.tben_minus_prog2x.count.gbm.n256.mean,-1,3,3.3
+permuted control,0.012,wc.test.perm_minus_random.count.gbm.n256.mean,1,3,3.3
+permuted control lo,-0.010,wc.test.perm_minus_random.count.gbm.n256.lo,1,3,3.3
+permuted control hi,0.035,wc.test.perm_minus_random.count.gbm.n256.hi,1,3,3.3
+V2 spec replication,-0.063,wc.test.v2spec_sben_minus_rfprog.count.ridge.n256.mean,1,3,3.3; 4.1
+V2 spec replication lo,-0.094,wc.test.v2spec_sben_minus_rfprog.count.ridge.n256.lo,1,3,3.3
+V2 spec replication hi,-0.033,wc.test.v2spec_sben_minus_rfprog.count.ridge.n256.hi,1,3,3.3
+n64 tben-prog,0.029,wc.test.tben_minus_prog.count.gbm.n64.mean,1,3,3.3
+n64 tben-prog lo,-0.006,wc.test.tben_minus_prog.count.gbm.n64.lo,1,3,3.3
+n64 tben-prog hi,0.064,wc.test.tben_minus_prog.count.gbm.n64.hi,1,3,3.3
+cal slope n256,0.07,wc.calibration.gbm.n256.cal_slope_mean,1,2,3.3
+cal slope n1024,0.18,wc.calibration.gbm.n1024.cal_slope_mean,1,2,3.3
+Epi A ceiling,0.022,epi.test.oracle_tau_minus_random.count.gbm.n256.mean,-1,3,3.4
+Epi A tben vs random,0.002,epi.test.tben_minus_random.count.gbm.n256.mean,-1,3,3.4
+Epi A prog vs random,0.025,epi.test.prog_minus_random.count.gbm.n256.mean,-1,3,3.4
+Epi A dose tben-prog,-0.006,epi.test.tben_minus_prog.dose.gbm.n256.mean,1,3,3.4
+Epi A dose tben-prog lo,-0.009,epi.test.tben_minus_prog.dose.gbm.n256.lo,1,3,3.4
+Epi A dose tben-prog hi,-0.004,epi.test.tben_minus_prog.dose.gbm.n256.hi,1,3,3.4
+Epi B tben-prog n256,-0.319,epib.test.tben_minus_prog.count.gbm.n256.mean,1,3,3.4
+Epi B tben-prog n256 lo,-0.349,epib.test.tben_minus_prog.count.gbm.n256.lo,1,3,3.4
+Epi B tben-prog n256 hi,-0.288,epib.test.tben_minus_prog.count.gbm.n256.hi,1,3,3.4
+Epi B tben-prog dose,-0.530,epib.test.tben_minus_prog.dose.gbm.n256.mean,1,3,3.4
+Epi B tben-prog n1024,-0.378,epib.test.tben_minus_prog.count.gbm.n1024.mean,1,3,3.4
+Epi B ceiling,0.330,epib.test.oracle_tau_minus_random.count.gbm.n256.mean,-1,3,3.4
+Epi B S-learner gain,0.224,epib.gain.count.gbm.n256.sben.mean,1,3,3.4
+zero-shot B tben,0.020,epib.zero_shot.gain.count.gbm.n256.tben.mean,1,3,3.4
+zero-shot B tben lo,-0.031,epib.zero_shot.gain.count.gbm.n256.tben.lo,1,3,3.4
+zero-shot B tben hi,0.070,epib.zero_shot.gain.count.gbm.n256.tben.hi,1,3,3.4
+C4 tben-prog count,-0.147,wc.refined.tben_minus_prog.count.mean,1,3,3.4
+C4 tben-prog count lo,-0.205,wc.refined.tben_minus_prog.count.lo,1,3,3.4
+C4 tben-prog count hi,-0.088,wc.refined.tben_minus_prog.count.hi,1,3,3.4
+C4 tben-prog dose,-0.271,wc.refined.tben_minus_prog.dose.mean,1,3,3.4
+C4 tben-prog dose lo,-0.305,wc.refined.tben_minus_prog.dose.lo,1,3,3.4
+C4 tben-prog dose hi,-0.237,wc.refined.tben_minus_prog.dose.hi,1,3,3.4
+C4 ATE,0.845,wc.refined.ate_never_minus_always.mean,1,3,3.4
+LTT certified slices,0.55,wc.gate.test.gbm.n256.ltt.ltt_certified_mean,1,2,3.5
+LTT cohorts with selection,8,wc.gate.test.gbm.n256.ltt.cohorts_with_selection,1,0,3.5
+LTT coverage pct,10.9,wc.gate.test.gbm.n256.ltt.coverage_mean,100,1,Abstract; 3.5
+LTT net-harm cohorts,0,wc.gate.test.gbm.n256.ltt.cohorts_selected_set_net_harmful,1,0,3.5
+LTT violation upper,0.17,wc.gate.test.gbm.n256.ltt.violation_hi,1,2,3.5
+always-never,-0.535,wc.gatecontrast.test.gbm.n256.always_minus_never.mean,1,3,3.5
+point-never,-0.376,wc.gatecontrast.test.gbm.n256.point_minus_never.mean,1,3,3.5
+boot-never,-0.129,wc.gatecontrast.test.gbm.n256.boot_q10_minus_never.mean,1,3,3.5
+ltt-never,-0.082,wc.gatecontrast.test.gbm.n256.ltt_minus_never.mean,1,3,3.5
+ltt-always,0.453,wc.gatecontrast.test.gbm.n256.ltt_minus_always.mean,1,3,Abstract; 3.5
+ltt-always lo,0.411,wc.gatecontrast.test.gbm.n256.ltt_minus_always.lo,1,3,3.5
+ltt-always hi,0.495,wc.gatecontrast.test.gbm.n256.ltt_minus_always.hi,1,3,3.5
+Epi B ltt-always,0.122,epib.gatecontrast.test.gbm.n256.ltt_minus_always.mean,1,3,3.5
+Epi B ltt-always lo,0.017,epib.gatecontrast.test.gbm.n256.ltt_minus_always.lo,1,3,3.5
+Epi B ltt-always hi,0.227,epib.gatecontrast.test.gbm.n256.ltt_minus_always.hi,1,3,3.5
+Epi B LTT coverage pct,60,epib.gate.test.gbm.n256.ltt.coverage_mean,100,0,3.5
+delay10 ATE,-0.644,wc.delay010.population.ate_mean,1,3,3.5
+delay25 ATE,-1.177,wc.delay025.population.ate_mean,1,3,3.5
+delay25 LTT net harm,8,wc.gate.delay025.gbm.n256.ltt.cohorts_selected_set_net_harmful,1,0,3.5
+delay25 LTT with selection,8,wc.gate.delay025.gbm.n256.ltt.cohorts_with_selection,1,0,3.5
+delay10 LTT net harm,8,wc.gate.delay010.gbm.n256.ltt.cohorts_selected_set_net_harmful,1,0,3.5
+delay25 point net harm,20,wc.gate.delay025.gbm.n256.point.cohorts_selected_set_net_harmful,1,0,3.5
+delay25 boot net harm,20,wc.gate.delay025.gbm.n256.boot_q10.cohorts_selected_set_net_harmful,1,0,3.5
+novelty delay25 pct,0.7,wc.gate.delay025.gbm.n256.ltt.ood_reject_frac_mean,100,1,3.5
+novelty nominal pct,0.9,wc.gate.test.gbm.n256.ltt.ood_reject_frac_mean,100,1,3.5
+novelty noise pct,100,wc.gate.noise005.gbm.n256.ltt.ood_reject_frac_mean,100,0,3.5
+novelty missing pct,30,wc.gate.missing010.gbm.n256.ltt.ood_reject_frac_mean,100,0,3.5
+recert delay25 coverage,0,wc.gate.delay025.gbm.n256.ltt_recal.coverage_mean,1,0,3.5
+recert delay25 slices,0,wc.gate.delay025.gbm.n256.ltt_recal.recal_certified_mean,1,0,3.5
+sgain125 LTT harm,3,wc.gate.sgain125.gbm.n256.ltt.cohorts_selected_set_net_harmful,1,0,3.5
+sgain125 LTT selection,7,wc.gate.sgain125.gbm.n256.ltt.cohorts_with_selection,1,0,3.5
+sgain125 boot harm,9,wc.gate.sgain125.gbm.n256.boot_q10.cohorts_selected_set_net_harmful,1,0,3.5
+sgain125 boot selection,18,wc.gate.sgain125.gbm.n256.boot_q10.cohorts_with_selection,1,0,3.5
+Ridge T-benefit-prog count n256,-0.022,wc.test.tben_minus_prog.count.ridge.n256.mean,1,3,3.3 (rev 2026-12-02)
+Ridge count n256 lo,-0.054,wc.test.tben_minus_prog.count.ridge.n256.lo,1,3,3.3 (rev 2026-12-02)
+Ridge count n256 hi,0.011,wc.test.tben_minus_prog.count.ridge.n256.hi,1,3,3.3 (rev 2026-12-02)
+Ridge T-benefit-prog count n1024,-0.073,wc.test.tben_minus_prog.count.ridge.n1024.mean,1,3,3.3 (rev 2026-12-02)
+Ridge count n1024 lo,-0.102,wc.test.tben_minus_prog.count.ridge.n1024.lo,1,3,3.3 (rev 2026-12-02)
+Ridge count n1024 hi,-0.045,wc.test.tben_minus_prog.count.ridge.n1024.hi,1,3,3.3 (rev 2026-12-02)
+Ridge T-benefit-prog dose n256,-0.089,wc.test.tben_minus_prog.dose.ridge.n256.mean,1,3,3.3 (rev 2026-12-02)
+Ridge dose n256 lo,-0.123,wc.test.tben_minus_prog.dose.ridge.n256.lo,1,3,3.3 (rev 2026-12-02)
+Ridge dose n256 hi,-0.055,wc.test.tben_minus_prog.dose.ridge.n256.hi,1,3,3.3 (rev 2026-12-02)
+Epi calibration eligible,6762,epi.counts.cal_elig.sum,1,0,3.1 (rev 2026-12-02)
+delay10 always lengthens,0.644,wc.delay010.population.ate_mean,-1,3,3.5 (rev 2026-12-02)
+delay25 always lengthens,1.177,wc.delay025.population.ate_mean,-1,3,3.5 (rev 2026-12-02)
+Abstract Epi B tben-prog,0.319,epib.test.tben_minus_prog.count.gbm.n256.mean,-1,3,Abstract (rev 2026-12-02)
