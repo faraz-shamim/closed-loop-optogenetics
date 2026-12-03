@@ -3,9 +3,9 @@
 Code, pre-registered protocol, saved results and manuscript for a simulation study of event allocation in closed-loop optogenetics. The study compares ranking events by predicted treatment benefit against ranking by predicted untreated severity (prognosis). It uses count- and dose-matched allocation and certified abstention, and tests these in two neural-mass simulators: a Wilson–Cowan model and an independently implemented Epileptor. All evidence is simulated; no biological efficacy is claimed.
 
 Authors: 
-Faraz Shamim (KIST Medical College and Teaching Hospital), f.raz.sh10@gmail.com
-Raziya Akhtar Hussain (KIST Medical College and Teaching Hospital), raziya.hussain2027@gmail.com
-Rohan Gurung (KIST Medical College and Teaching Hospital), gurungrohan98053@gmail.com
+Faraz Shamim (KIST Medical College and Teaching Hospital), f.raz.sh10@gmail.com\
+Raziya Akhtar Hussain (KIST Medical College and Teaching Hospital), raziya.hussain2027@gmail.com\
+Rohan Gurung (KIST Medical College and Teaching Hospital), gurungrohan98053@gmail.com\
 Durgadatta Bhattarai (KIST Medical College and Teaching Hospital), durgadatta13579@gmail.com
 ## Repository layout
 
